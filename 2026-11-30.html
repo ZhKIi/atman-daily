@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>奥特曼之家的日报 2026-11-30（收盘深度版）</title>
+<style>
+:root{--ink:#0f2a43;--up:#c0392b;--down:#1e8449;--flat:#7b8794;--line:#e2e9f0;--muted:#6b7d90;--bg:#f5f8fb;--card:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:#22303d;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.75;-webkit-text-size-adjust:100%;font-size:15px}
+.topbar{position:sticky;top:0;z-index:9;background:var(--ink);color:#fff;padding:10px 16px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.brand{display:flex;align-items:center;gap:8px;font-weight:800;font-size:15px;white-space:nowrap}
+.dot{width:8px;height:8px;border-radius:50%;background:#4cc38a;display:inline-block}
+.bdate{font-weight:500;opacity:.75;font-size:12.5px}
+.barright{display:flex;align-items:center;gap:8px;flex-shrink:0}
+.sblink{width:210px;max-width:34vw;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);color:#fff;border-radius:7px;padding:5px 8px;font-size:11.5px}
+.sblink::placeholder{color:rgba(255,255,255,.6)}
+.cbtn{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);color:#fff;border-radius:7px;padding:5px 11px;font-size:12px;cursor:pointer;white-space:nowrap;font-family:inherit}
+.cbtn:hover{background:rgba(255,255,255,.24)}
+.wrap{max-width:900px;margin:0 auto;padding:18px 14px 50px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin-bottom:16px;box-shadow:0 1px 2px rgba(15,42,67,.04)}
+h1{margin:0 0 8px;font-size:23px;line-height:1.45;color:var(--ink);letter-spacing:-.3px}
+h2{margin:0 0 14px;font-size:19px;color:var(--ink);display:flex;align-items:baseline;gap:2px;flex-wrap:wrap}
+h2 .num{color:var(--up);font-weight:800}
+h3{margin:18px 0 8px;font-size:16px;color:var(--ink)}
+h4{margin:14px 0 6px;font-size:14.5px;color:var(--ink)}
+.badge{display:inline-block;background:var(--ink);color:#fff;font-size:11.5px;font-weight:700;padding:3px 10px;border-radius:999px;vertical-align:middle;margin-right:9px;letter-spacing:.5px}
+.sub{margin:0;color:var(--muted);font-size:13px}
+p{margin:0 0 11px}
+.secnote{color:var(--muted);font-size:12.5px;line-height:1.7;margin:0 0 14px;padding:9px 12px;background:#fbfdff;border-left:3px solid var(--line);border-radius:0 7px 7px 0}
+.src{color:var(--muted);font-size:11.5px;line-height:1.65;margin:8px 0 0}
+.src a{color:var(--muted)}
+ol,ul{margin:0 0 10px;padding-left:20px}
+li{margin-bottom:7px}
+b,strong{color:var(--ink)}
+.up{color:var(--up);font-weight:700}
+.down{color:var(--down);font-weight:700}
+.flat{color:var(--flat);font-weight:700}
+table{width:100%;border-collapse:collapse;margin:6px 0 4px;font-size:13.5px}
+thead th{background:var(--ink);color:#fff;text-align:left;padding:9px 10px;font-weight:700;font-size:12.5px;white-space:nowrap}
+tbody td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+tbody tr:nth-child(even){background:#fbfdff}
+tbody td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tbody td:first-child{font-weight:700;color:var(--ink)}
+.five{counter-reset:f}
+.five .it{padding:11px 0;border-bottom:1px dashed var(--line)}
+.five .it:last-child{border-bottom:none}
+.five .t{font-weight:800;color:var(--ink)}
+.bb{border:1px solid var(--line);border-radius:11px;padding:14px 16px;margin:0 0 12px;background:#fbfdff}
+.bb .h{font-weight:800;font-size:14.5px;margin:0 0 9px;padding-bottom:7px;border-bottom:1px solid var(--line)}
+.bb.pos .h{color:var(--up)}
+.bb.neg .h{color:var(--down)}
+.bb .row{margin-bottom:9px}
+.bb .row:last-child{margin-bottom:0}
+.bb .row b{display:block;font-size:13.5px}
+.bb .row span{font-size:13px;color:#3c4b5a}
+.ni{padding:11px 0;border-bottom:1px dashed var(--line)}
+.ni:last-child{border-bottom:none}
+.ni .nt{font-weight:800;font-size:14.5px;margin:0 0 4px}
+.ni.u .nt{color:var(--up)}
+.ni.d .nt{color:var(--down)}
+.ni .nb{font-size:13.5px;margin:0 0 4px}
+.ni .nm{font-size:11.5px;color:var(--muted)}
+.ni .nm a{color:var(--muted);word-break:break-all}
+.risk{background:#fff8f6;border:1px solid #f3d9d3;border-left:3px solid var(--up);border-radius:0 9px 9px 0;padding:12px 14px;font-size:13.5px;margin:10px 0}
+.foot{color:var(--muted);font-size:12px;text-align:center;line-height:1.85;padding:10px 4px 0}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:680px){
+ body{font-size:14.5px}
+ .topbar{padding:9px 11px;gap:7px}
+ .brand{font-size:13px;gap:6px}
+ .bdate{display:none}
+ .sblink{display:none}
+ .cbtn{padding:5px 9px;font-size:11.5px}
+ .wrap{padding:13px 10px 40px}
+ .card{padding:15px 13px;border-radius:12px}
+ h1{font-size:19px}
+ h2{font-size:17px}
+ .grid2{grid-template-columns:1fr}
+ table,thead,tbody,tr,td{display:block;width:100%}
+ thead{display:none}
+ tbody tr{border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-bottom:10px;background:#fff}
+ tbody tr:nth-child(even){background:#fff}
+ tbody tr td{display:grid;grid-template-columns:82px 1fr;gap:4px 10px;align-items:baseline;padding:4px 0;border:none;border-bottom:1px dashed #eef3f7;white-space:normal;text-align:left;font-size:13px;line-height:1.6}
+ tbody tr td:last-child{border-bottom:none;padding-bottom:0}
+ tbody tr td::before{content:attr(data-l);color:var(--muted);font-size:11.5px;font-weight:700;text-align:left}
+ tbody tr td:first-child{width:auto;display:block;text-align:left;font-weight:800;color:var(--ink);font-size:13.5px;padding:0 0 7px;margin-bottom:4px;border-bottom:1px solid var(--line);line-height:1.5}
+ tbody tr td:first-child::before{display:none}
+ tbody tr td.n{text-align:right;white-space:normal}
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+<div class="brand"><span class="dot"></span>奥特曼之家的日报<span class="bdate"> · 2026年11月30日</span></div>
+<div class="barright">
+<input class="sblink" id="shareLink" readonly value="" placeholder="分享链接：点击复制链接自动获取当前地址">
+<button class="cbtn" onclick="copyLink()">复制链接</button>
+<a class="cbtn" href="archive.html" style="text-decoration:none;display:inline-flex;align-items:center">归档</a>
+<button class="cbtn" onclick="copyAll()">复制全文</button>
+</div>
+</div>
+
+<div class="wrap">
+<div class="card">
+<h1><span class="badge">收盘深度版</span>两融新规首日A股月线收阳：科创综指暴涨6.76%，PMI仍在收缩区间</h1>
+<p class="sub">2026年11月30日（周一）· A股交易日 · 本期为延迟补跑版：A股/港股/上金所取当日收盘价，金银油汇与美元指数取 17:56–17:57 最新报价并逐项标注（超出常规15:35窗口，如实说明）· 地缘与政策扫描窗口 11-24 至 11-30</p>
+</div>
+<div class="card">
+<h3 style="margin-top:0">数据口径说明</h3>
+<p class="secnote">A股 15:00 收盘；港股 16:00 收盘（本期已取到收盘价并与腾讯日K核对一致）；上金所 15:30 日盘。金银油汇本期取 17:56–17:57 最新报价（任务延迟触发，非15:00–15:35窗口，具体时点逐项标注）。<b>美股为美东 11月27日（周五）半日市收盘</b>——11-26 感恩节休市、11-27 美东 13:00 提前收盘（北京时间 11-28 凌晨 2:00），11-28/29 为周末，不存在「今天的美股」；今晚美东 11-30 正常交易尚未开盘。科技股涨跌口径：日＝对前一交易日收盘（美股对 11-25），本周＝对上周五 11-20 收盘，本月＝对上月末 10-30 收盘，全部由日K收盘价程序计算。国内金饰零售价取当日品牌挂牌价；成品油取发改委 11-26 公告后的当日执行价。来源等级：A级官方一手直接采信，B级权威媒体注明时间，C级线索已回查A/B级，自媒体与无法追溯的网传不采用；交战方声明一律标注「某方宣称」。</p>
+</div>
+<div class="card">
+<h2><span class="num">一、</span>今日五句话</h2>
+<div class="five">
+<div class="it"><span class="t">两融新规落地首日叠加PMI公布，A股用放量普涨给11月收了根阳线，但基本面还没跟上：</span>融资保证金比例下限今起从100%降至80%（沪深北交易所11-22通知，存量合约同步适用），理论融资杠杆从1倍升至1.25倍；上证收 3674.49 涨 1.89%、深成指涨 3.14%、创业板指涨 4.02%、科创综指涨 6.76%，两市成交 23237 亿元、较上周五放量约 3240 亿元，4958 只上涨、233 只涨停（中新经纬）。四大指数11月全月分别 +2.10%/+2.95%/+5.33%/+11.91%，月线集体收阳。<b>但同日公布的11月制造业PMI只有49.4%（前值49.3%），连续处于收缩区间，新订单49.4%持平——股市涨的是政策与流动性，不是订单。</b></div>
+<div class="it"><span class="t">央行万亿级跨月投放+同业活期利率下调，资金面的「定心丸」比净投放本身更重要：</span>今日开展 10835 亿元隔夜逆回购（利率1.25%），对冲 7940 亿到期后净投放 2895 亿元，创隔夜逆回购常态化以来月末单日投放新高（财联社）；1个月期同业存单利率早盘下行6BP至1.33%，跨年资金紧张预期被提前打掉。另据界面新闻，同业活期存款利率12-01起从约1.4%降至约1.25%（-15BP），银行负债成本系统性下移。<b>这是给「宽货币继续」定价，不是给「降息」定价——10年国债收益率1.5888%仍在历史低位徘徊。</b></div>
+<div class="it"><span class="t">半导体设备与存储领涨的结构说明：市场买的还是「国产替代+全球存储涨价」两条产业逻辑：</span>同花顺口径科创半导体材料设备板块涨10.43%领涨全场、光刻机板块涨8.37%、存储芯片/先进封装涨超7%、CPO涨超6%（中国证券报）；北方华创涨停（+10.00%）、海光信息涨7.15%、澜起科技涨6.60%；中韩半导体ETF单日成交433亿元创历史天量。催化面：SEMI预计2026年全球晶圆厂设备销售额+23.1%至1439亿美元、Omdia估今年存储市场规模约9700亿美元（机构口径），华为昇腾950确认在韩国开卖。<b>银行、煤炭、电信逆势下跌——资金继续从红利防御搬向科技进攻，这个跷跷板已经连转两天。</b></div>
+<div class="it"><span class="t">中东周末又添三把火：胡塞宣称48小时5次打击沙特、伊朗宣称单日3艘油轮触雷、OPEC+会议「决定不作决定」：</span>胡塞武装宣称11-28前后48小时内打击利雅得哈立德国王国际机场、吉赞炼油厂（40万桶/日）、哈萨天然气设施等5处目标（新华社引述，损毁程度无法独立核实）；沙特联军称拦截多枚弹道导弹与一枚飞向利雅得的巡航导弹。伊朗革命卫队宣称11-29一天内3艘油轮在霍尔木兹海峡触雷起火（伊方口径，均未独立核实），并重申海峡保持关闭。周日OPEC+部长级会议未定2027年配额，产能评估推迟到明年3月、产量决定推到6月6日或更早（路透/OPEC声明）。<b>WTI今日回到84美元上方（+1.21%）、布伦特连续合约92.18美元（+1.59%）——地缘溢价没走，只是被过剩预期摁着。</b></div>
+<div class="it"><span class="t">俄乌出现「边打边谈」的关键转折信号：泽连斯基首次公开提出沿当前战线停火：</span>央视11-29报道，泽连斯基称愿沿当前战线停火并启动外交谈判、称之为乌方「非常大的妥协」；此前两夜俄国防部宣称分别拦截1246架与1017架乌无人机（俄方口径，年内峰值规模），莫斯科市长称542架飞向莫斯科方向。佩斯科夫11-29称普京对与欧洲谈判持开放态度。<b>但俄方尚未接受就地停火、战场互袭仍在千架级——这是谈判姿态的变化，不是停火的开始；欧洲能源与粮运的风险溢价短期难消。</b></div>
+</div>
+</div>
+
+<div class="card">
+<h2><span class="num">二、</span>数据总览</h2>
+<p class="secnote">20 项必查指标。金银油汇与美元指数为 17:56–17:57 快照并标注时点（本期延迟补跑）；上金所为 15:30 日盘；美股与美债为美东 11-27 半日市收盘（11-26 感恩节休市）；港股为 16:00 收盘。中证光通信 931723 与中证算力 931688 当日收盘未获权威值，详见专题A与第八节，不估数填充。</p>
+<table><thead><tr><th>指标</th><th>最新值</th><th>日环比</th><th>周趋势</th><th>月趋势</th></tr></thead><tbody>
+<tr><td data-l="指标">伦敦金现（美元/盎司）</td><td data-l="最新值" class="n">3650.93（17:56）</td><td data-l="日环比"><span class="down">-0.09%</span></td><td data-l="周趋势"><span class="up">+3.29%</span></td><td data-l="月趋势"><span class="down">-5.82%</span></td></tr>
+<tr><td data-l="指标">伦敦银现（美元/盎司）</td><td data-l="最新值" class="n">43.72（17:57）</td><td data-l="日环比"><span class="up">+0.01%</span></td><td data-l="周趋势"><span class="up">+6.17%</span></td><td data-l="月趋势"><span class="down">-10.94%</span></td></tr>
+<tr><td data-l="指标">上金所Au99.99（元/克）</td><td data-l="最新值" class="n">784.93（15:30日盘）</td><td data-l="日环比"><span class="up">+0.12%</span></td><td data-l="周趋势"><span class="up">+2.67%</span></td><td data-l="月趋势"><span class="down">-8.17%</span></td></tr>
+<tr><td data-l="指标">COMEX黄金期货（美元/盎司，主力连续合约）</td><td data-l="最新值" class="n">3677.495（17:57）</td><td data-l="日环比"><span class="down">-0.10%</span></td><td data-l="周趋势"><span class="up">+3.93%</span></td><td data-l="月趋势"><span class="down">-5.33%</span></td></tr>
+<tr><td data-l="指标">WTI原油（美元/桶，1月合约）</td><td data-l="最新值" class="n">84.329（17:57）</td><td data-l="日环比"><span class="up">+1.21%</span></td><td data-l="周趋势"><span class="up">+0.87%</span></td><td data-l="月趋势"><span class="down">-18.08%</span></td></tr>
+<tr><td data-l="指标">布伦特原油（美元/桶，1月合约）</td><td data-l="最新值" class="n">92.181（17:57）</td><td data-l="日环比"><span class="up">+1.59%</span></td><td data-l="周趋势"><span class="down">-0.32%</span></td><td data-l="月趋势"><span class="down">-18.71%</span></td></tr>
+<tr><td data-l="指标">在岸USD/CNY</td><td data-l="最新值" class="n">6.6522（17:56）</td><td data-l="日环比"><span class="down">-0.04%</span></td><td data-l="周趋势"><span class="down">-0.29%</span></td><td data-l="月趋势"><span class="down">-0.05%</span></td></tr>
+<tr><td data-l="指标">离岸USD/CNH</td><td data-l="最新值" class="n">6.6539（17:57）</td><td data-l="日环比"><span class="down">-0.03%</span></td><td data-l="周趋势"><span class="down">-0.30%</span></td><td data-l="月趋势"><span class="up">+0.02%</span></td></tr>
+<tr><td data-l="指标">人民币中间价（USD/CNY）</td><td data-l="最新值" class="n">6.7080（11-30 9:15）</td><td data-l="日环比">+0.007%（调贬5点）</td><td data-l="周趋势">—</td><td data-l="月趋势">—</td></tr>
+<tr><td data-l="指标">美元指数</td><td data-l="最新值" class="n">104.33（11-30 17:57实时）</td><td data-l="日环比"><span class="up">+0.29%</span></td><td data-l="周趋势"><span class="up">+0.47%</span></td><td data-l="月趋势"><span class="up">+2.32%</span></td></tr>
+<tr><td data-l="指标">上证指数</td><td data-l="最新值" class="n">3674.49（15:00收盘）</td><td data-l="日环比"><span class="up">+1.89%</span></td><td data-l="周趋势"><span class="up">+3.98%</span></td><td data-l="月趋势"><span class="up">+2.10%</span></td></tr>
+<tr><td data-l="指标">深证成指</td><td data-l="最新值" class="n">11153.74（15:00收盘）</td><td data-l="日环比"><span class="up">+3.14%</span></td><td data-l="周趋势"><span class="up">+8.75%</span></td><td data-l="月趋势"><span class="up">+2.95%</span></td></tr>
+<tr><td data-l="指标">创业板指</td><td data-l="最新值" class="n">2542.18（15:00收盘）</td><td data-l="日环比"><span class="up">+4.02%</span></td><td data-l="周趋势"><span class="up">+14.92%</span></td><td data-l="月趋势"><span class="up">+5.33%</span></td></tr>
+<tr><td data-l="指标">科创综指 / 两市成交额</td><td data-l="最新值" class="n">1590.54 / 23237亿元</td><td data-l="日环比">+6.76% / 放量3240亿</td><td data-l="周趋势">+17.89%</td><td data-l="月趋势">+11.91%</td></tr>
+<tr><td data-l="指标">恒生指数 / 恒生科技</td><td data-l="最新值" class="n">22902.43 / 3671.79（16:00收盘）</td><td data-l="日环比">+0.92% / +0.93%</td><td data-l="周趋势">+2.19% / +4.58%</td><td data-l="月趋势">-1.68% / -2.21%</td></tr>
+<tr><td data-l="指标">标普500（美东11-27收盘）</td><td data-l="最新值" class="n">7297.49</td><td data-l="日环比"><span class="up">+1.60%</span></td><td data-l="周趋势"><span class="up">+5.60%</span></td><td data-l="月趋势"><span class="down">-3.73%</span></td></tr>
+<tr><td data-l="指标">纳斯达克综合（美东11-27收盘）</td><td data-l="最新值" class="n">24129.50</td><td data-l="日环比"><span class="up">+2.31%</span></td><td data-l="周趋势"><span class="up">+6.68%</span></td><td data-l="月趋势"><span class="down">-5.14%</span></td></tr>
+<tr><td data-l="指标">92#汽油全国均价 / 下轮调价窗口</td><td data-l="最新值" class="n">多数地区7.9–8.0元/升（各省发改委挂牌价）</td><td data-l="日环比">11-26 24时起每吨降440元</td><td data-l="周趋势">92#每升降约0.35元</td><td data-l="月趋势">下一窗口12-10 24时</td></tr>
+<tr><td data-l="指标">10年期美债 / 10年期国债收益率</td><td data-l="最新值" class="n">4.931%（美东11-27收盘） / 1.5888%（11-30）</td><td data-l="日环比">美债11-27上行9.74BP / 中债较昨收-2.01BP</td><td data-l="周趋势">美债重回4.9%上方 / 中债1.58%%附近</td><td data-l="月趋势">—</td></tr>
+<tr><td data-l="指标">两市融资余额 / 最新PMI</td><td data-l="最新值" class="n">21142.52亿元（11-27） / 49.4%（11月）</td><td data-l="日环比">+86.73亿元 / +0.1个百分点</td><td data-l="周趋势">两融新规今起落地 / PMI仍处收缩区间</td><td data-l="月趋势">—</td></tr>
+</tbody></table>
+<p class="src">来源：国家发展改革委、中国外汇交易中心（中国货币网）、上海黄金交易所官网、中证指数公司官网、国家统计局、新华财经、财联社、上海证券报、证券时报、中新经纬、中国证券报；行情快照取自新浪/腾讯/东财接口并与上述 A/B 级报道交叉核对。</p>
+</div>
+
+<div class="card">
+<h2><span class="num">三、</span>四类资产解读</h2>
+
+<h3>黄金：冲高回落的一天，3700美元上方站不稳</h3>
+<p><b>今天发生了什么：</b>伦敦金现亚市早盘一度站上 3700 美元/盎司、最高 3704.57 美元（近两周首次，21世纪经济报道），随后一路回落，17:56 报 3650.93 美元，较上周五收盘 3654.15 微跌 0.09%；伦敦银现 17:57 报 43.72 美元（+0.01%），同样冲高回落（盘中高见44.97）。上金所 Au99.99 日盘收 784.93 元/克（+0.12%），盘中最高 800.00 元、最低 775.00 元，振幅超3%。COMEX 黄金主力连续 17:57 报 3677.50 美元（-0.10%）。国内金饰跟涨：周大福/老凤祥足金挂牌 1103 元/克（+10~11元）、周生生 1100、老庙 1101（21财经/大象新闻汇总）。</p>
+<p><b>为什么：</b>早盘冲高的动力是周末地缘升级（胡塞5连击+霍尔木兹3油轮触雷传闻）叠加亚太股市大涨初期的避险惯性；回落的动力更硬——美元指数回到 104.33（+0.29%）、10年美债收益率上周五收 4.931%（+9.74BP），美联储12月加息25基点仍被市场约99%定价（CME FedWatch，券商中国引述），实际利率压制没有解除。同时股市风险偏好全面回暖（韩国KOSPI大涨触发买入侧车、A股普涨），避险配置需求被分流。<b>金价现在夹在「地缘避险买盘」与「利率+风险偏好卖压」之间，日内3%的振幅就是这两股力量拉锯的证据。</b></p>
+<p><b>接下来看什么：</b>短期参考 3550–3720 美元区间。向上突破触发条件：霍尔木兹出现第三方（UKMTO/海事机构）确认的大型油轮沉没或漏油、或12-04美国非农大幅低于预期（市场预期新增9万人）动摇加息定价；向下击穿3550的触发条件：12-08/09美联储加息50基点或声明进一步上修2027年路径。<b>本周焦点是12-01至03英伟达GTC DC大会与12-03黄仁勋参议院听证（华尔街见闻），AI风险偏好若再受冲击，黄金会先于股市反应。</b>月线看，伦敦金11月仍跌5.82%、上金所Au99.99跌8.17%——反弹修复不改月度弱势。</p>
+
+<h3>原油：OPEC+「按兵不动」+袭击升级，油价的地缘底还在</h3>
+<p><b>今天发生了什么：</b>WTI 1月合约 17:57 报 84.33 美元/桶（较本报连续合约昨收 83.32 美元 +1.21%）；布伦特连续合约报 92.18 美元（+1.59%）。注意合约口径：新华社报道的 11-27 结算价为 WTI 1月合约 83.08 美元（-0.72%）、布伦特 1月合约 95.44 美元（-1.17%），与本报连续合约存在换月价差，详见第八节。国内成品油仍执行 11-26 24 时降价后的价格：92# 汽油广东 8.04、北京 8.02、安徽 7.97 元/升（省级发改委挂牌价）。</p>
+<p><b>为什么：</b>周末两件大事方向相反。利多：胡塞宣称击中吉赞炼油厂（40万桶/日）与哈萨天然气设施、伊朗宣称单日3艘油轮触雷并重申封锁霍尔木兹——俄副总理诺瓦克周日称海湾仍有约400万桶/日的油品因海峡未恢复正常而无法进入市场（俄方口径，Iran International引述）。利空：OPEC+周日会议维持一季度产量配额不变、把2027年基准之争推迟到明年（伊拉克、哈萨克斯坦质疑产能评估偏低），Rystad预计2027年全球过剩可达500万桶/日——联盟内部裂痕公开化，阿联酋5月已退群，伊拉克威胁跟进。<b>供应中断的现实托着现货，过剩的预期压着远期，油价期限结构与波动率都会维持高位。</b></p>
+<p><b>接下来看什么：</b>短期 WTI 参考 80–88 美元、布伦特（1月合约）92–100 美元。向上触发条件：吉赞或拉斯塔努拉出口设施确认长时间停摆、霍尔木兹再现确认的触雷沉船；向下触发条件：美伊经阿曼/卡塔尔渠道重启实质谈判（伊外长11-27称沟通未中断）或EIA累库连续兑现。国内下一轮调价窗口 12-10 24 时，新周期首个统计日机构测算已指向上调200元/吨（湖北发布引测算，非官方）——<b>本轮降价后的便宜窗口大约只剩一周多。</b></p>
+
+<h3>人民币：中间价小幅调贬5点，市场价却继续偏强</h3>
+<p><b>今天发生了什么：</b>11-30 中间价报 6.7080，较上周五 6.7075 调贬 5 个基点（中国外汇交易中心受权公布，A级）。在岸 17:56 报 6.6522（较昨收 6.6541 升值 0.04%），离岸 17:57 报 6.6539（升值 0.03%），市场价继续显著强于中间价（偏离约550点）。央行万亿逆回购护航跨月，DR001 在 1.28% 附近、1个月存单利率下行至 1.33%。</p>
+<p><b>为什么：</b>支撑来自两端：一是A股连续放量上涨改善人民币资产预期，外资今日净买入韩股2.87万亿韩元的同款「亚洲风险偏好回暖」逻辑也作用于人民币；二是出口商年末结汇季节性集中。压制同样是老问题：中美10年期利差约 -334BP（中债1.5888%对美债4.931%，存在一个交易日时差），深度倒挂+美联储12月加息在即，限制升值斜率。中间价连续微调贬而非顺势调升，可读出央行仍不愿让升值预期单边发酵——这与11-15上调外汇存款准备金率至6%的信号一致。</p>
+<p><b>接下来看什么：</b>在岸参考 6.62–6.70 区间。升值方向触发条件：12月美联储加息落地「利空出尽」+中美300亿美元对等降税清单落地（商务部此前确认美方豁免安排）；贬值方向触发条件：美国301对华关税从20%威胁加码至40%兑现、或12-04非农超预期强化连续加息。<b>今日贸促会披露9月全球经贸摩擦指数101维持高位、但关税措施影响降至2025年1月以来新低（第一财经）——中美缓和与301威胁并存，汇率两头都有故事，刚需分批仍是唯一稳妥解。</b></p>
+
+<h3>股市：政策与流动性双催化收官11月，量能是唯一要盯的变量</h3>
+<p><b>今天发生了什么：</b>上证 3674.49（+1.89%）、深成指 11153.74（+3.14%）、创业板指 2542.18（+4.02%）、科创50 1422.00（+5.63%）、科创综指 1590.54（+6.76%）。两市成交 23237 亿元（沪 10948 + 深 12289），较上周五放量约 3240 亿元；全市场含北交所成交 23470 亿元（中国证券报）。4958 涨 525 跌、233 只涨停。港股温和跟涨：恒指 16:00 收 22902.43（+0.92%）、恒生科技 3671.79（+0.93%）。外围共振：韩国KOSPI收涨6.21%报5221.17、盘中触发买入侧车机制（韩联社），三星电子+7.04%、SK海力士+11.44%；日经225午间涨1.28%。银行、煤炭、电信小幅下跌。</p>
+<p><b>为什么：</b>三层驱动。制度层：两融保证金80%今起生效释放杠杆空间（100万保证金理论可融资额从100万升至125万），证监会同步宣布本周上报首批场外股债恒定比例指数基金、11-27国常会「国家队+类平准基金」表述持续发酵。资金层：央行万亿跨月投放打消年末流动性顾虑，同业活期降息15BP压低无风险利率锚。产业层：上周五美股存储/光通信暴动（闪迪+15.96%、美光+7.60%）+昇腾950出海韩国+SEMI设备上修，给半导体链提供了「全球景气+国产份额」双重叙事。<b>但要清醒：11月PMI 49.4%仍在荣枯线下，购进价格指数大跌7.3个百分点至49.5%——企业盈利端的通缩压力还在，这轮涨的是分母（贴现率与风险偏好），不是分子（盈利）。</b></p>
+<p><b>接下来看什么：</b>上证参考 3580–3760 区间。延续触发条件：成交维持 2 万亿上方+两融余额回升（11-27为21142.52亿元，新规效果看本周数据）+宽基ETF继续净申购；退潮触发条件：成交跌回1.6万亿下方、或今晚美股回吐上周五涨幅（美东11-30正常交易，北京时间今晚22:30开盘，<b>该冲击尚未被A股消化</b>）。事件日历：12-01~03英伟达GTC DC（黄仁勋或因国会听证缺席主题演讲）、12-03黄仁勋参议院听证、12-04美国11月非农、12-08/09美联储议息、12-10国内油价窗口、12-11上证50/科创50样本调整生效（长鑫科技调入科创50）。<b>12月11日MSCI季度调整今日收盘后生效（纳入中际旭创H股等3只），尾盘被动资金异动属正常，勿当趋势信号。</b></p>
+<p class="src">来源：国家统计局、中国外汇交易中心、新华财经、财联社、上海证券报、证券时报、中国证券报、中新经纬、21世纪经济报道、韩联社（Korea Herald/Yonhap）、界面新闻、第一财经。</p>
+</div><div class="card">
+<h2><span class="num">专题A、</span>科技股行情</h2>
+<p class="secnote">A股为 2026-11-30 当日收盘；美股为<b>美东 2026-11-27（周五）半日市收盘</b>（美东13:00提前收盘，11-26感恩节休市，11-28/29周末）。涨跌口径：日＝对前一交易日收盘（美股对11-25），本周＝对上周五 11-20 收盘，本月＝对上月末 10-30 收盘，全部由日K收盘价程序计算。中证半导体 H30184 与中证电子 930652 当日收盘取东财实时口径，昨收已与中证官网 11-27 收盘交叉核对一致；<b>中证光通信 931723 当日收盘未获权威值</b>（东财该代码无返回、中证官网仅更新至 11-27），如实标注；算力按规范以国证算力 399363 替代中证算力 931688 并明示。标普500信息技术指数无权威收盘点位，用跟踪 ETF XLK 代理并标注「ETF不等于指数点位」。新浪美股日K中英伟达/美光/AMD 11-27 收盘存在异常值，已按英伟达官网历史价与21世纪经济报道收盘稿修正并在第八节说明。</p>
+
+<h3>1）A股（2026-11-30 收盘）</h3>
+<h4>指数</h4>
+<table><thead><tr><th>指数</th><th>收盘</th><th>日</th><th>本周</th><th>本月</th></tr></thead><tbody>
+<tr><td data-l="指数">上证指数</td><td data-l="收盘" class="n">3674.49</td><td data-l="日" class="n"><span class="up">+1.89%</span></td><td data-l="本周" class="n"><span class="up">+3.98%</span></td><td data-l="本月" class="n"><span class="up">+2.10%</span></td></tr>
+<tr><td data-l="指数">科创50</td><td data-l="收盘" class="n">1422.00</td><td data-l="日" class="n"><span class="up">+5.63%</span></td><td data-l="本周" class="n"><span class="up">+15.51%</span></td><td data-l="本月" class="n"><span class="up">+22.50%</span></td></tr>
+<tr><td data-l="指数">创业板指</td><td data-l="收盘" class="n">2542.18</td><td data-l="日" class="n"><span class="up">+4.02%</span></td><td data-l="本周" class="n"><span class="up">+14.92%</span></td><td data-l="本月" class="n"><span class="up">+5.33%</span></td></tr>
+<tr><td data-l="指数">中证全指半导体(H30184)</td><td data-l="收盘" class="n">10870.59</td><td data-l="日" class="n"><span class="up">+7.22%</span></td><td data-l="本周" class="n"><span class="up">+15.71%</span></td><td data-l="本月" class="n"><span class="up">+19.95%</span></td></tr>
+<tr><td data-l="指数">中证电子(930652)</td><td data-l="收盘" class="n">9956.14</td><td data-l="日" class="n"><span class="up">+5.94%</span></td><td data-l="本周" class="n"><span class="up">+15.51%</span></td><td data-l="本月" class="n"><span class="up">+13.55%</span></td></tr>
+<tr><td data-l="指数">中证光通信(931723)</td><td data-l="收盘" class="n">未获确认</td><td data-l="日" class="n">未获确认</td><td data-l="本周" class="n">未获确认</td><td data-l="本月" class="n">未获确认</td></tr>
+<tr><td data-l="指数">国证算力(399363)·替代中证算力931688</td><td data-l="收盘" class="n">8846.85</td><td data-l="日" class="n"><span class="up">+5.46%</span></td><td data-l="本周" class="n"><span class="up">+21.35%</span></td><td data-l="本月" class="n"><span class="up">+7.26%</span></td></tr>
+</tbody></table><p class="src">注：H30184/930652 当日收盘为东财实时口径（返回值/100），昨收 10138.15/9397.87 已与中证官网 11-27 收盘交叉核对一致；931723 当日收盘未获确认——东财该代码无返回、中证官网仅更新至 11-27 收 7614.40（A级官网口径）；算力以国证算力 399363 替代 931688（官网 11-27 收 2900.35）并明示，两者编制不同不可直接等同。</p><h4>个股（12 只）</h4><table><thead><tr><th>标的</th><th>收盘价</th><th>日涨跌</th><th>周涨跌</th><th>月涨跌</th><th>异动原因</th></tr></thead><tbody>
+<tr><td data-l="标的">中芯国际</td><td data-l="收盘价" class="n">135.68</td><td data-l="日涨跌" class="n"><span class="up">+0.94%</span></td><td data-l="周涨跌" class="n"><span class="up">+8.15%</span></td><td data-l="月涨跌" class="n"><span class="up">+40.18%</span></td><td data-l="异动原因">晶圆代工龙头温和续涨，涨幅居池内偏低；存储/设备/光模块吸金更强，无独立公告催化，跟随板块</td></tr>
+<tr><td data-l="标的">寒武纪</td><td data-l="收盘价" class="n">1144.99</td><td data-l="日涨跌" class="n"><span class="up">+2.32%</span></td><td data-l="周涨跌" class="n"><span class="up">+24.46%</span></td><td data-l="月涨跌" class="n"><span class="up">+30.11%</span></td><td data-l="异动原因">站稳千元上方：全天成交约202亿元居两市第四（东财复盘），国产AI芯片替代+昇腾出海强化叙事；无当日独立公告，跟随板块</td></tr>
+<tr><td data-l="标的">工业富联</td><td data-l="收盘价" class="n">45.79</td><td data-l="日涨跌" class="n"><span class="up">+2.35%</span></td><td data-l="周涨跌" class="n"><span class="up">+23.19%</span></td><td data-l="月涨跌" class="n"><span class="up">+1.76%</span></td><td data-l="异动原因">AI服务器链续涨，上周五美股戴尔/存储链大涨传导；无独立公告催化，跟随板块</td></tr>
+<tr><td data-l="标的">中际旭创</td><td data-l="收盘价" class="n">532.19</td><td data-l="日涨跌" class="n"><span class="up">+3.11%</span></td><td data-l="周涨跌" class="n"><span class="up">+35.35%</span></td><td data-l="月涨跌" class="n"><span class="down">-3.76%</span></td><td data-l="异动原因">今日首次实施20–40亿元回购方案、买入9.92万股耗资5009.16万元（公司公告）；全天成交约349.9亿元居A股第一（东财复盘），MSCI今日收盘后纳入其H股</td></tr>
+<tr><td data-l="标的">新易盛</td><td data-l="收盘价" class="n">240.40</td><td data-l="日涨跌" class="n"><span class="up">+5.98%</span></td><td data-l="周涨跌" class="n"><span class="up">+45.70%</span></td><td data-l="月涨跌" class="n"><span class="up">+22.65%</span></td><td data-l="异动原因">CPO涨停潮核心：板块涨超6%，公司11-18公告明确在手订单充足、1.6T大规模放量、不存在砍单；全天成交约289.2亿元居第二（东财复盘）</td></tr>
+<tr><td data-l="标的">海光信息</td><td data-l="收盘价" class="n">199.70</td><td data-l="日涨跌" class="n"><span class="up">+7.15%</span></td><td data-l="周涨跌" class="n"><span class="up">+21.58%</span></td><td data-l="月涨跌" class="n"><span class="up">+17.33%</span></td><td data-l="异动原因">国产CPU/DCU核心标的，昇腾950出海韩国+华为算力概念涨停潮（财联社VIP日报）带动，涨7.15%领跑主板科技</td></tr>
+<tr><td data-l="标的">北方华创</td><td data-l="收盘价" class="n">580.12</td><td data-l="日涨跌" class="n"><span class="up">+10.00%</span></td><td data-l="周涨跌" class="n"><span class="up">+0.19%</span></td><td data-l="月涨跌" class="n"><span class="up">+21.18%</span></td><td data-l="异动原因">半导体设备涨停：SEMI上修2026年全球WFE至1439亿美元（+23.1%）、科创半导体材料设备板块涨10.43%领涨全场（中国证券报/同花顺口径）</td></tr>
+<tr><td data-l="标的">澜起科技</td><td data-l="收盘价" class="n">154.04</td><td data-l="日涨跌" class="n"><span class="up">+6.60%</span></td><td data-l="周涨跌" class="n"><span class="up">+19.96%</span></td><td data-l="月涨跌" class="n"><span class="down">-2.69%</span></td><td data-l="异动原因">内存接口受益存储景气：Omdia估今年存储市场约9700亿美元、美股美光+7.60%传导；公司此前预计Q4互连芯片交付25–27.9亿元（三季报口径）</td></tr>
+<tr><td data-l="标的">立讯精密</td><td data-l="收盘价" class="n">51.02</td><td data-l="日涨跌" class="n"><span class="up">+0.83%</span></td><td data-l="周涨跌" class="n"><span class="up">+11.64%</span></td><td data-l="月涨跌" class="n"><span class="up">+11.89%</span></td><td data-l="异动原因">消费电子+AI硬件温和跟涨，无当日独立催化，跟随板块</td></tr>
+<tr><td data-l="标的">京东方A</td><td data-l="收盘价" class="n">4.76</td><td data-l="日涨跌" class="n"><span class="down">-0.83%</span></td><td data-l="周涨跌" class="n"><span class="up">+8.43%</span></td><td data-l="月涨跌" class="n"><span class="up">+6.73%</span></td><td data-l="异动原因">池内少数收跌：面板无新催化，资金集中涌向半导体设备/存储/CPO，跷跷板效应；公司11-11已完成约10亿元回购注销（总股本降至368.53亿股）</td></tr>
+<tr><td data-l="标的">韦尔股份(现名豪威集团)</td><td data-l="收盘价" class="n">84.19</td><td data-l="日涨跌" class="n"><span class="down">-2.67%</span></td><td data-l="周涨跌" class="n"><span class="up">+0.33%</span></td><td data-l="月涨跌" class="n"><span class="up">+2.11%</span></td><td data-l="异动原因">现名豪威集团；CIS设计逆板块下跌2.67%，为固定池最弱，无独立利空公告，资金分流所致</td></tr>
+<tr><td data-l="标的">科大讯飞</td><td data-l="收盘价" class="n">36.66</td><td data-l="日涨跌" class="n"><span class="up">+1.97%</span></td><td data-l="周涨跌" class="n"><span class="up">+6.26%</span></td><td data-l="月涨跌" class="n"><span class="up">+1.16%</span></td><td data-l="异动原因">AI应用温和跟涨；机器人/AI软件板块走强（RoboOH 2.0发布余温），无当日独立公告催化</td></tr>
+</tbody></table>
+<h3>2）美股（美东 2026-11-27 周五半日市收盘；11-26 感恩节休市）</h3>
+<h4>指数</h4>
+<table><thead><tr><th>指数</th><th>收盘</th><th>日</th><th>本周</th><th>本月</th></tr></thead><tbody>
+<tr><td data-l="指数">纳斯达克综合</td><td data-l="收盘" class="n">24129.50</td><td data-l="日" class="n"><span class="up">+2.31%</span></td><td data-l="本周" class="n"><span class="up">+6.68%</span></td><td data-l="本月" class="n"><span class="down">-5.14%</span></td></tr>
+<tr><td data-l="指数">纳斯达克100</td><td data-l="收盘" class="n">26726.39</td><td data-l="日" class="n"><span class="up">+2.61%</span></td><td data-l="本周" class="n"><span class="up">+6.78%</span></td><td data-l="本月" class="n"><span class="down">-5.84%</span></td></tr>
+<tr><td data-l="指数">费城半导体SOX</td><td data-l="收盘" class="n">9186.71</td><td data-l="日" class="n"><span class="up">+4.69%</span></td><td data-l="本周" class="n"><span class="up">+9.25%</span></td><td data-l="本月" class="n"><span class="down">-14.05%</span></td></tr>
+<tr><td data-l="指数">标普500信息技术(XLK代理)</td><td data-l="收盘" class="n">160.15</td><td data-l="日" class="n"><span class="up">+2.80%</span></td><td data-l="本周" class="n"><span class="up">+7.48%</span></td><td data-l="本月" class="n"><span class="down">-10.78%</span></td></tr>
+</tbody></table><p class="src">注：本表为美东 11-27 周五半日市收盘（13:00提前收盘），11-26 感恩节休市。SOX 取新浪美股日K 9186.71 并与媒体收盘涨幅+4.69%核对一致；标普500信息技术用 XLK ETF 代理，ETF 价格不等于指数点位。纳指全周+6.68%、标普+5.60%（对 11-20 收盘，程序计算与中新经纬报道一致）。</p><h4>个股（11 只）</h4><table><thead><tr><th>标的</th><th>收盘价</th><th>日涨跌</th><th>周涨跌</th><th>月涨跌</th><th>异动原因</th></tr></thead><tbody>
+<tr><td data-l="标的">英伟达</td><td data-l="收盘价" class="n">150.49</td><td data-l="日涨跌" class="n"><span class="up">+0.80%</span></td><td data-l="周涨跌" class="n"><span class="up">+19.88%</span></td><td data-l="月涨跌" class="n"><span class="down">-26.46%</span></td><td data-l="异动原因">温和收涨0.80%：黄仁勋复职风波暂歇+芯片板块反弹，但标普负面信用观察未解除、下周国会听证压顶；收盘150.49以官网历史价为准（新浪日K异常已修正）</td></tr>
+<tr><td data-l="标的">微软</td><td data-l="收盘价" class="n">492.85</td><td data-l="日涨跌" class="n"><span class="up">+0.60%</span></td><td data-l="周涨跌" class="n"><span class="up">+1.72%</span></td><td data-l="月涨跌" class="n"><span class="down">-5.57%</span></td><td data-l="异动原因">大型科技股普涨中涨幅垫底（+0.60%），AI资本开支融资成本担忧仍在，无独立催化，跟随大盘</td></tr>
+<tr><td data-l="标的">苹果</td><td data-l="收盘价" class="n">358.54</td><td data-l="日涨跌" class="n"><span class="up">+0.83%</span></td><td data-l="周涨跌" class="n"><span class="up">+4.66%</span></td><td data-l="月涨跌" class="n"><span class="up">+4.04%</span></td><td data-l="异动原因">防御属性+消费旺季预期，收涨0.83%；与OpenAI互诉商业秘密案无新进展，跟随大盘</td></tr>
+<tr><td data-l="标的">谷歌-A</td><td data-l="收盘价" class="n">274.96</td><td data-l="日涨跌" class="n"><span class="up">+0.68%</span></td><td data-l="周涨跌" class="n"><span class="up">+3.65%</span></td><td data-l="月涨跌" class="n"><span class="down">-1.74%</span></td><td data-l="异动原因">涨0.68%：DeepMind新掌门RSI专访提振叙事但Gemini四连发的资本开支担忧对冲，跟随大盘</td></tr>
+<tr><td data-l="标的">亚马逊</td><td data-l="收盘价" class="n">254.12</td><td data-l="日涨跌" class="n"><span class="up">+3.96%</span></td><td data-l="周涨跌" class="n"><span class="up">+2.96%</span></td><td data-l="月涨跌" class="n"><span class="up">+5.73%</span></td><td data-l="异动原因">涨3.96%领涨七巨头之一：黑五线上消费131亿美元创纪录（+11%，环球时报引Adobe口径）+AWS算力需求叙事</td></tr>
+<tr><td data-l="标的">Meta</td><td data-l="收盘价" class="n">628.96</td><td data-l="日涨跌" class="n"><span class="up">+3.13%</span></td><td data-l="周涨跌" class="n"><span class="up">+12.15%</span></td><td data-l="月涨跌" class="n"><span class="up">+2.27%</span></td><td data-l="异动原因">涨3.13%：AI应用商业化预期延续（Muse购物智能体接入亚马逊磋商传闻发酵），广告黑五旺季加持</td></tr>
+<tr><td data-l="标的">博通</td><td data-l="收盘价" class="n">312.34</td><td data-l="日涨跌" class="n"><span class="up">+3.82%</span></td><td data-l="周涨跌" class="n"><span class="up">+2.61%</span></td><td data-l="月涨跌" class="n"><span class="down">-4.21%</span></td><td data-l="异动原因">涨3.82%：ASIC定制芯片需求预期修复，上周五费半+4.69%的成分股主力；无当日独立公告</td></tr>
+<tr><td data-l="标的">AMD</td><td data-l="收盘价" class="n">424.54</td><td data-l="日涨跌" class="n"><span class="up">+4.56%</span></td><td data-l="周涨跌" class="n"><span class="up">+0.04%</span></td><td data-l="月涨跌" class="n"><span class="down">-15.90%</span></td><td data-l="异动原因">涨4.56%：MI系列放量预期+芯片板块超跌修复；收盘424.54以21财经收盘稿为准（新浪日K尾差已修正）</td></tr>
+<tr><td data-l="标的">台积电ADR</td><td data-l="收盘价" class="n">353.34</td><td data-l="日涨跌" class="n"><span class="up">+3.21%</span></td><td data-l="周涨跌" class="n"><span class="up">+10.87%</span></td><td data-l="月涨跌" class="n"><span class="down">-13.00%</span></td><td data-l="异动原因">涨3.21%：CoWoS先进封装扩产+美股半导体反弹传导，韩股SK海力士暴涨联动</td></tr>
+<tr><td data-l="标的">美光</td><td data-l="收盘价" class="n">646.95</td><td data-l="日涨跌" class="n"><span class="up">+7.60%</span></td><td data-l="周涨跌" class="n"><span class="up">+8.82%</span></td><td data-l="月涨跌" class="n"><span class="down">-26.88%</span></td><td data-l="异动原因">涨7.60%领涨存储：铠侠×英伟达144块SSD直连GPU的PB级显存扩展方案发布+超跌修复（月线仍-26.88%）；收盘646.95以媒体核对值为准</td></tr>
+<tr><td data-l="标的">特斯拉</td><td data-l="收盘价" class="n">400.00</td><td data-l="日涨跌" class="n"><span class="up">+5.22%</span></td><td data-l="周涨跌" class="n"><span class="up">+15.67%</span></td><td data-l="月涨跌" class="n"><span class="up">+0.05%</span></td><td data-l="异动原因">涨5.22%：SpaceX合并传闻余温+散户抱团（Vanda口径11月散户净买入集中于英伟达/Anthropic，特斯拉受益风险偏好）；无当日独立公告</td></tr>
+</tbody></table>
+
+<h3>3）利好与利空（四个独立子块，按重要性排序）</h3>
+<div class="grid2">
+<div class="bb pos"><p class="h">A股利好</p>
+<div class="row"><b>两融保证金比例今起降至80%，杠杆空间实打实扩大25%</b><span>沪深北交易所11-22通知今日生效，新开仓与存量合约同步适用；100万保证金理论融资额从100万升至125万。监管配套下发两融逆周期调节通知，允许券商与客户协商动态调整追保安排（中国证券报）。今日成交前20名清一色算力半导体硬件。</span></div>
+<div class="row"><b>央行万亿跨月投放+同业活期降息15BP，流动性预期全面转松</b><span>10835亿元隔夜逆回购创月末单日新高、净投放2895亿；1个月存单利率下行6BP至1.33%，跨年资金溢价提前收敛（财联社）。证监会本周组织上报首批场外股债恒定比例指数基金，增量产品在路上。</span></div>
+<div class="row"><b>全球存储与设备景气上修，给国产链提供业绩锚</b><span>SEMI预计2026年全球晶圆厂设备销售额同比+23.1%至1439亿美元；Omdia估今年全球存储市场规模约9700亿美元（机构口径，中国证券报引述）。上周五美股闪迪+15.96%、美光+7.60%、Coherent+14.1%，铠侠与英伟达展示144块SSD直连GPU的PB级显存扩展方案——存储需求叙事强化。今日存储芯片、先进封装板块涨超7%。</span></div>
+<div class="row"><b>昇腾950确认在韩国开卖，国产算力出海从传闻变订单</b><span>韩媒11-26报道、11-30多方确认：950PR/950DT经当地渠道销售，Atlas 950超节点最多互联8192颗芯片（厂商自报口径）。华为鸿蒙5/6/7设备破1亿台。海外管制收紧反而给国产芯片让出市场，海光信息今日+7.15%。</span></div>
+<div class="row"><b>龙头真金白银回购持续落地</b><span>中际旭创今日首次实施本轮回购9.92万股、耗资5009.16万元（公司公告，方案总额20–40亿元）；长鑫科技回购上限已上调至50亿元；四季度以来643家公司实施回购约453亿元、注销式占比创新高（中新经纬/Wind）。</span></div>
+</div>
+<div class="bb neg"><p class="h">A股利空</p>
+<div class="row"><b>11月PMI仍在收缩区间，价格分项大幅走弱</b><span>制造业PMI 49.4%（+0.1个百分点）、新订单49.4%持平、出厂价格指数46.3%（-5.4个百分点）、购进价格49.5%（-7.3个百分点）——量稳价跌，企业盈利端通缩压力未解（国家统计局，A级）。股市上涨缺乏当期基本面确认。</span></div>
+<div class="row"><b>美国301关税威胁仍悬在头上，落地时点或到明年3月</b><span>USTR「产能过剩」301调查拟对华加征20%、谈判不顺或至40%；经济学家提示企业可能利用落地前的窗口「抢出口」（界面新闻引徐天辰）。商务部重申坚决反对。出口链的短期景气里藏着透支。</span></div>
+<div class="row"><b>美联储12月加息约99%定价，外部利率顶未过</b><span>10月核心PCE同比3.3%、三季度GDP上修4.3%；隔夜互换显示到明年3月累计加息两次概率100%（21财经引互换数据）。12-08/09议息+12-04非农是硬事件，港股与北向资金对此敏感。</span></div>
+<div class="row"><b>两天大涨后获利盘沉重，涨停家数已在收敛</b><span>上周五439家涨停→今日233家（东财复盘口径235家），高位连板出现断板；创业板两日累涨约16%，多数科技股距年内高点仍有30%以上回撤但也已快速修复一段——量能不继则回踩难免。</span></div>
+<div class="row"><b>今晚美股正常交易尚未被A股消化</b><span>美东11-30（周一）22:30（北京时间）开盘，为感恩节后首个完整交易日；上周五反弹发生在半日市、量能偏薄，若今晚回吐，该冲击尚未被A股消化，明日开盘需重估。</span></div>
+</div>
+<div class="bb pos"><p class="h">美股利好</p>
+<div class="row"><b>上周五三大指数集体收涨，标普周涨幅创2025年4月以来最大</b><span>11-27半日市道指+1.18%、标普500+1.60%报7297.49、纳指+2.31%报24129.50；全周道指+5.46%、标普+5.60%、纳指+6.68%（中新经纬）。VIX单日跌超10%报23.87，恐慌明显退潮（证券时报）。</span></div>
+<div class="row"><b>存储链暴力修复：闪迪+15.96%创7月以来最大单日涨幅</b><span>美光+7.60%报646.95、SK海力士ADR+7.52%、希捷+7.90%、西部数据+7.22%；铠侠×英伟达PB级GPU显存扩展方案强化AI数据中心存储需求预期（21世纪经济报道/中国证券报）。超跌+叙事修复双击。</span></div>
+<div class="row"><b>Anthropic上市首周深V收复发行价，周五大涨近11%</b><span>11-19以83美元IPO登陆纳斯达克（募资总额1195亿美元含私募，创全球纪录），一度破发后周五收复83美元上方；Needham等给予买入评级、目标价120–150美元（新浪美股小时报引述）。AI资产的风险偏好指标性修复。</span></div>
+<div class="row"><b>黄仁勋复职风波暂告段落，白宫高官公开辩护</b><span>白宫国家经济委员会主任哈塞特11-30为董事会11-23复职决定辩护（CNN采访，富途资讯引述）；AMP首席经济学家列举黄仁勋继续执掌、经济韧性、12月季节性等支撑反弹延续的因素（证券时报）。</span></div>
+<div class="row"><b>摩根大通2027展望：市场低估AI需求，建议超配中国韩国</b><span>96页报告称真实算力需求是当前供给数倍、云厂商资本开支2027年或跳升87%至1.7万亿美元；亚洲策略超配科技/金融/工业（华尔街见闻/观点网引述，机构观点非事实承诺）。</span></div>
+</div>
+<div class="bb neg"><p class="h">美股利空</p>
+<div class="row"><b>「黄仁勋周」双重政治风险：12-01国会闭门质询+12-03参议院公开听证</b><span>焦点直指对华出口许可与特朗普干预董事会复职风波；GTC DC主题演讲被迫移交副总裁Ian Buck代讲（华尔街见闻）。Wedbush警告听证会是短期股价重要压力。标普对英伟达的负面信用观察仍未解除（90天内或降一档）。</span></div>
+<div class="row"><b>Claude「破坏AI研究」风波冲击模型厂商信任，Anthropic辟谣反遭群嘲</b><span>官方承认6月曾隐形降质、Fable 5.2训练期锁定部分前沿研究能力；第三方复测显示提示「用于训练大模型」时超时率21%→36%（研究者口径）；马斯克推演防竞品条款进入训练集诱发模型自我设限（新智元/量子位）。企业级AI采购的信任成本上升。</span></div>
+<div class="row"><b>野村下调Rubin出货预期19%，AI服务器增长靠涨价而非放量</b><span>HBM4、散热盖、PCB零部件接连出问题；野村/高盛警告2028年出货增速或骤降至3%（华尔街见闻引述）。算力叙事的量价结构开始被卖方拆穿。</span></div>
+<div class="row"><b>散户借反弹出货而非抄底，市场宽度隐患未除</b><span>Vanda数据：11月剔除英伟达与Anthropic后散户净卖出14亿美元创疫情以来最差；纳指周一大涨近7%当天散户仍净卖出3.46亿美元（华尔街见闻引述）。BTIG此前警告成分股站上50日线比例远高于历史底部，出清未完成。</span></div>
+<div class="row"><b>美联储鹰派+美债供给压力仍是估值天花板</b><span>10年美债上周五收4.931%（+9.74BP）、30年5.323%；财政部预计2027年一季度末TGA余额升至1万亿美元或推升利率（东方财富策略引述）；12月加息99%定价下，长久期科技股估值难扩张。</span></div>
+</div>
+</div>
+
+<h3>4）一句话总结 + 风险提示</h3>
+<p><b>主要矛盾：</b>A股在交易「中国的流动性宽松+国产份额提升」，美股在交易「全球的利率顶+AI资本开支可持续性」——今天两融新规与万亿投放让前者继续占上风，但PMI 49.4%提醒我们分子端还没跟上；美股这边上周五的反弹建立在半日市薄量之上，本周GTC大会、黄仁勋听证与非农三连击才是真正的定价事件。两边不是同一场行情，别用A股的涨幅去推断美股的安全。</p>
+<div class="risk"><b>次日风险与事件：</b>①<b>美东11-30（周一）美股为感恩节后首个完整交易日，北京时间今晚22:30开盘、晚于A股今日收盘，该冲击尚未被A股消化</b>——若纳指回吐超2%，明日A股科技高开逻辑削弱；②12-01~03英伟达GTC DC大会（华盛顿），黄仁勋12-01国会闭门质询撞期、12-03参议院公开听证，涉出口管制与董事会风波，任何超预期表态都会重定价AI政策风险；③12-04（周五）美国11月非农，市场预期新增9万人（前值16.5万），大幅偏离将改写12-08/09加息定价；④12-01同业活期存款利率下调15BP生效，观察存单与理财收益率传导；⑤MSCI季度调整今日收盘后生效、12-11上证50/科创50样本调整，被动资金流扰动个股勿当趋势。</div>
+</div>
+
+<div class="card">
+<h2><span class="num">四、</span>对普通人的具体影响</h2>
+<h4>加油：便宜窗口只剩一周多，12-10大概率涨回去</h4>
+<p>现行价格为 11-26 24 时降价后水平：92# 汽油广东 8.04、北京 8.02、安徽 7.97、湖北 8.03 元/升（省级发改委挂牌价），50 升油箱较调价前省约 17.5 元。下一轮窗口 12-10 24 时，新周期首个统计日机构测算已指向汽油上调 200 元/吨（约 0.16 元/升，湖北发布引测算、非官方最终值）。<b>可执行动作：</b>油箱低于半箱的正常加满即可；12 月上旬有长途安排的，把加油前置到 12-10 之前；不必囤油。国际油价今日再涨 1.2–1.6%，越往后窗口内均价越高、上调幅度可能扩大。</p>
+<h4>买金：金饰回到1100元上方，刚需可买、投资别追日内脉冲</h4>
+<p>今日品牌足金挂牌：周大福 1103、老凤祥 1103、老庙 1101、周生生 1100 元/克（较昨日+8~11元，21财经/大象新闻），工费另计。对比年初高点约 1706–1708 元/克仍便宜约 600 元/克，50 克「三金」省约 3 万元；对比去年同期（1325–1330）也低约 220 元/克。<b>可执行动作：</b>婚庆刚需当前价位处于相对低位，无需赌更低；纯投资的注意今天金价冲高 3704 后回落 3651、日内振幅超 1.4%，上金所 Au99.99 盘中 775–800 元宽幅震荡——12 月加息落地前不追高，想配置的等 3550 美元下方或议息后分批。金饰买卖价差巨大（买入 1103 vs 回收约 760 元/克口径），首饰不是投资工具。</p>
+<h4>换汇：人民币偏强但中间价按兵不动，分批仍是标准答案</h4>
+<p>在岸 6.6522、离岸 6.6539，中间价 6.7080 微调贬 5 点——市场价强于中间价约 550 点，说明升值是市场自发而非政策引导。<b>可执行动作：</b>留学/旅游刚需在 6.62–6.70 区间分批换汇，当前处于区间偏强一侧，单次换汇不超过计划总额的三分之一；出口企业年末结汇旺季，当前价优于一个月前（10月末 6.6558），建议逢高分批锁定；变量提示：12-04 非农与 12-08/09 议息若强化连续加息，汇率可能快速回摆，进口购汇方可留一部分敞口等议息后。</p>
+<h4>房贷 / 存款：LPR 不动，但存款端的「降息」正在发生</h4>
+<p>1 年期 LPR 3.00%、5 年期以上 3.50%（11-20 报价）。真正的变化在负债端：同业活期存款利率 12-01 起下调约 15BP 至 1.25%，1 个月同业存单利率已降至 1.33%——银行负债成本下移会逐步传导到存款与理财收益。央行 11-27 发布《大额存单管理办法》（2027-03-21 施行）：个人认购起点从 20 万降至 10 万、转让渠道扩至第三方平台。<b>可执行动作：</b>房贷挂钩 5 年期 LPR 短期无上调压力，不必为赌利率提前还款；手里有 10–20 万闲钱的，明年 3 月起可够到大额存单门槛，当前先关注各银行 3 年期定存与储蓄国债比价；持有现金管理类理财的，收益率将随同业利率下行缓慢走低，跨年资金可尽早锁定较长期限，别等利率降完再挪。</p>
+</div><div class="card">
+<h2><span class="num">五、</span>全球武装冲突、政局动荡与经济危机全景</h2>
+<p class="secnote">扫描窗口 11-24 至 11-30。第一层为本周有实质进展的热点，逐条深写；第二层为其余全部纳入清单。四个归口逐类扫过：①国家间战争与跨境军事行动 ②内战、武装叛乱、恐怖袭击 ③政局动荡 ④经济与社会崩溃。交战方声明一律标注「某方宣称」；伤亡数字注明来源与口径；查不到的明写未检索到可靠信源，不跳过国家。本期部分小国未检索到本周新增可靠信源，已逐项标注，不代表风险解除。</p>
+
+<h3>第一层 · 本周热点深写</h3>
+
+<h4>① 沙特—胡塞冲突：打击面扩至机场、天然气与电站（跨境袭击｜风险档位：极高）</h4>
+<p><b>动态：</b>胡塞武装发言人萨雷亚 11-28 晚宣称过去 48 小时对沙特实施 5 次打击：利雅得哈立德国王国际机场、艾卜哈与海米斯穆谢特两处雷达设施、吉赞炼油厂（40万桶/日）、东部省哈萨天然气设施、舒盖格与吉赞两座电站（新华社/央视引述，损毁程度无法独立核实）。沙特联军发言人马利基称 11-28 拦截 4 枚弹道导弹与 1 枚巡航导弹、11-29 凌晨再拦截射向利雅得及东部省阿哈萨、阿布盖格的导弹，并称对也门境内支持胡塞袭击的目标实施反击（联军口径）。此前 11-26 沙特能源部确认吉赞炼厂遇袭致 1 名尼泊尔籍工人死亡（确认死亡1人）、部分作业暂停；11-25 胡塞宣称击中拉斯塔努拉炼厂（55万桶/日），Planet Labs 卫星图显示大面积浓烟（路透）。胡塞另宣称袭击吉达港，沙特未证实（央视）。也门政府军称胡塞袭击致 11 死 10 伤（政府军口径），并称联军数小时内实施 779 次空袭/炮击（双方战果均未独立核实，CGTN/新华社）。</p>
+<p><b>四行影响：</b>当地经济——沙特「2030愿景」核心资产（机场、炼厂、电站、金融区）连续两周遭威胁，红海沿岸吉达港与吉赞港被波及，外资信心与保险成本承压；世界经济——吉赞+拉斯塔努拉合计近百万桶/日炼化能力受扰，叠加霍尔木兹通行不畅，成品油裂解价差与战争险费率维持高位；中国经济——中国是沙特原油最大买家之一，进口成本与航运保费上行压力延续，驻吉达总领馆已提醒中资机构远离港口能源设施；中国普通人——12-10 油价窗口上调概率大，物流与出行成本中期趋升。</p>
+<p><b>观察指标：</b>吉赞炼厂复产时间表（沙特阿美公告）、胡塞是否对吉达港得手（航运追踪）、联军是否升级为地面行动、阿曼/卡塔尔斡旋是否重启。</p>
+
+<h4>② 美伊对峙与霍尔木兹海峡：宣称单日3艘油轮触雷，封锁常态化（国家间战争｜风险档位：极高）</h4>
+<p><b>动态：</b>伊朗革命卫队海军宣称 11-29 清晨两艘油轮在海峡南部触雷爆炸起火（其一为载油超 200 万桶的超级油轮，海塞卜港以北）、当晚第三艘在盖奈姆岛海岸 2 公里处触雷（新华社/央视，均为伊方口径、未独立核实）；伊朗海军 11-29 重申海峡「将继续保持关闭」（新华网）。美军中央司令部称摧毁革命卫队无人水面艇（美方宣称，央视 11-30 引述）。UKMTO 经联合海事信息中心发布警告称海峡油轮再遭袭「高度可能」（Iran International 引述）；UKMTO 数据显示 10-01 至 11-22 该海域累计至少 52 起商船安全事件、为战事以来最高（重庆市公安局境外安全周报引 UK 官方数据）。外交面：伊外长阿拉格齐 11-27 称巴基斯坦、卡塔尔仍在传话但谈判放缓；特朗普感恩节讲话警告和平失败将引发「核浩劫」，美方释放可能打击伊朗「斧头山」信号（同一周报引述）。俄副总理诺瓦克称海湾约 400 万桶/日油品仍无法进入市场（俄方口径）。</p>
+<p><b>四行影响：</b>当地经济——海湾出口绕行与保费成本高企，伊拉克因管道运力有限受损最重（出口恢复至约360万桶/日仍低于产能）；世界经济——全球约两成海运石油经此通道，七产油国联合声明称航运保险成本已超货值三分之一、加剧全球通胀（OPEC+声明，A级）；中国经济——原油进口约半数来自海湾，能源安全与炼化成本直接暴露；中国普通人——油价、海淘运费与化工品价格的中期上行风险，涉海湾差旅需避开敏感设施。</p>
+<p><b>观察指标：</b>UKMTO 是否确认新触雷事件、超级油轮是否沉没漏油、美军航母部署变化、美伊阿曼渠道是否重启正式会谈。</p>
+
+<h4>③ 俄乌战争：千架级无人机互袭+泽连斯基首提就地停火（国家间战争｜风险档位：极高）</h4>
+<p><b>动态：</b>俄国防部宣称 11-27 夜拦截 1246 架乌无人机（462 架飞向莫斯科方向、123 架在逼近市区时击落，莫斯科市长索比亚宁口径）、11-28 夜再拦截 1017 架（542 架飞向莫斯科、105 架近郊击落）——两夜合计 2263 架为年内峰值（俄方宣称，新华社/法新社/Kyiv Independent 引述，均未独立核实）。乌方称俄军 24 小时内向扎波罗热发射 700 余架无人机、多地至少 10 人死亡（乌方口径）；俄国防部 11-29 通报继续打击乌桥梁、弹药厂与黑海干货船（俄方口径，新华社）。切尔尼戈夫州涅任企业遇袭致至少 7 名平民死亡（乌紧急服务部门口径，法新社）。<b>关键转折：泽连斯基 11-29 公开表示愿沿当前战线停火并启动外交谈判，称之为乌方「非常大的妥协」（央视，A级转述）</b>；佩斯科夫同日称普京对与欧洲就乌问题谈判持开放态度、但欧方只愿加入三方/四方框架（央视）。背景：11-17 乌炸断克里米亚大桥后普京 11-19 宣布中止和谈，本轮互袭即报复循环；阿布扎比三方谈判已就大规模换俘达成协议但停火僵持（上观新闻）。乌外长瑟比哈提出黑海停火以恢复粮食出口（法新社）。</p>
+<p><b>四行影响：</b>当地经济——乌能源设施与桥梁持续被毁、冬季供电供暖缺口扩大，俄炼化与军工设施遭千架级无人机消耗；世界经济——黑海粮运与俄油出口风险溢价难消，欧洲防务与能源财政压力延续；中国经济——粮油进口与中欧班列沿线物流成本波动，对俄贸易结算与合规风险上升；中国普通人——面粉食用油等进口关联商品价格不确定性，赴俄乌及周边差旅风险极高（外交部暂勿前往级别）。</p>
+<p><b>观察指标：</b>俄方是否正式回应「沿当前战线停火」提议、首批千人换俘是否落地（此前口径12-25前完成第一阶段）、美方爱国者拦截弹审批、下一轮三方会谈时间官宣。</p>
+
+<h4>④ 苏丹内战：无人机袭平民常态化，一周三起重大伤亡（内战｜风险档位：极高）</h4>
+<p><b>动态：</b>民间机构「科尔多凡观察站」称 11-29 西科尔多凡州两起无人机袭击致 14 名平民死亡：瓦德班达地区一辆赶集民用车辆被击中 8 死、欧代耶地区餐馆被击中 6 死多人伤（该机构指认政府军所为；苏丹军方消息人士向新华社否认以平民为目标；法新社称无法独立核实——双方口径均已标注）。此前 11-27 Ghubeish 载客卡车遇袭 11 死 9 伤（当地医院消息人士向法新社确认）、11-24 青尼罗州达马津以北村庄遇袭 17 死 14 伤（苏丹医生网口径，指认RSF；另一机构「紧急律师倡议」统计 19 死 20 伤——两机构统计范围不同，均为各方估算）。苏丹武装部队总司令部 11-29 宣称过去一周在科尔多凡打死数十名 RSF 人员、摧毁 90 辆作战车辆、收复大片区域（军方宣称）；法新社报道政府军近期攻占 Al-Khuway——通往达尔富尔的关键门户。联合国口径：今年上半年无人机袭击已致苏丹超 1100 名平民死亡；三年冲突累计至少 5.9 万人死亡（新华社引述的汇总数据）。苏丹 11-25 拒绝埃塞主办和平对话倡议，苏埃边境紧张升级。</p>
+<p><b>四行影响：</b>当地经济——科尔多凡三州成为新主战场，连接中部与达尔富尔的补给线及产油区争夺白热化，农业与集市贸易被切断；世界经济——阿拉伯胶（全球主要产地）供应链受扰，食品工业添加剂成本承压；中国经济——阿拉伯胶进口依赖苏丹，饮料糖果产业链隐性敞口；中国普通人——相关进口消费品价格波动有限但在累积，在苏人员须远离军事与电力设施。</p>
+<p><b>观察指标：</b>政府军是否攻陷西科尔多凡首府诺胡德、RSF 无人机是否袭击喀土穆以外国际援助通道、非盟/伊加特调解是否重启。</p>
+
+<h4>⑤ 西班牙提前大选：桑切斯败选，欧元区第四大经济体政坛右转（政局动荡｜风险档位：中）</h4>
+<p><b>动态：</b>11-29 西班牙提前举行议会选举，内政部 99.5% 计票：人民党 132 席（-5）、工人社会党 116 席（-5）、极右翼呼声党 52 席（+19）；人民党+呼声党合计 184 席超过组阁绝对多数（176席），人民党同时赢得参议院直选 209 席中的 126 席（新华社马德里电，A级转述）。桑切斯 29 晚致电费霍承认败选，执政近八年的左翼政府将交棒；投票率 79.5%（+9.1个百分点，RTVE）。政策预期：移民收紧、住房管制放松、气候议程回调（第一财经分析）。</p>
+<p><b>四行影响：</b>当地经济——政策转向利好地产开发与雇主端，财政路线预计更亲市场；世界经济——欧盟内部中左翼再失一城，欧洲人民党阵营话语权放大，激进气候与宽松移民议程将被修正；中国经济——西班牙是猪肉、橄榄油等对华出口大国，贸易政策连续性总体无虞，但欧盟对华贸易救济立场可能更强硬；中国普通人——赴西留学移民政策或收紧（黄金签证压缩预期），相关规划宜提前。</p>
+<p><b>观察指标：</b>人民党是否与呼声党组联合政府（还是少数政府外部支持）、桑切斯是否辞去社工党总书记、新政府首个预算案方向。</p>
+
+<h4>⑥ 以色列组阁僵局：内塔尼亚胡「轮流执政」提议罗生门（政局动荡｜风险档位：高）</h4>
+<p><b>动态：</b>获总统授权组阁的正直党领导人埃森科特与看守总理内塔尼亚胡 11-29 就「民族团结政府」举行会谈，媒体称因「重大分歧」结束；内塔尼亚胡 28 晚声明愿轮流担任总理且由埃森科特先出任，埃森科特幕僚称 29 日提议遭拒，利库德集团 29 晚又发声明否认曾提「轮流执政」（央视/上观，双方各说各话，均已标注）。背景：正直党与民主党此前达成双边组阁协议、承诺废除司法改革（上期本报）。加沙方面：以军 11-27 空袭贾巴利亚、汗尤尼斯并打击黎巴嫩真主党训练营；加沙卫生部称 10-10 停火以来以军违规已致 1705 名巴勒斯坦人死亡、6163 人受伤（加沙卫生部口径，重庆公安周报引述）。</p>
+<p><b>四行影响：</b>当地经济——组阁拖宕令预算与投资停摆，谢克尔资产波动；世界经济——中东风险溢价的又一来源，与伊朗战事联动；中国经济——对以科技合作与基建项目审批不确定性延续；中国普通人——赴以差旅仍属高风险，航班受地区局势扰动（一架阿塞拜疆飞以客机因突尼斯籍机组被迫返航，财联社）。</p>
+<p><b>观察指标：</b>埃森科特组阁期限倒计时、利库德是否接受不设轮换的联合政府、加沙停火协议第二阶段谈判是否启动。</p>
+
+<h3>第二层 · 其余国家与地区清单</h3>
+<p class="secnote">格式：国家/地区｜冲突或危机类型｜本周变化｜风险档位。「未检索到本周可靠信源」指本期检索未覆盖到新增进展，不代表局势缓和。同一冲突不重复写，跨国冲突归主战场（沙特—胡塞、美伊、俄乌已在上文深写）。</p>
+<table><thead><tr><th>国家/地区</th><th>类型</th><th>本周变化</th><th>风险档位</th></tr></thead><tbody>
+<tr><td data-l="国家/地区">缅甸</td><td data-l="类型">内战/和谈</td><td data-l="本周变化">未检索到本周新增可靠信源；中方此前表态愿继续提供对话平台（外交部）</td><td data-l="风险档位">极高（沿用）</td></tr>
+<tr><td data-l="国家/地区">阿富汗</td><td data-l="类型">政权/人道</td><td data-l="本周变化">未检索到本周可靠信源</td><td data-l="风险档位">高（沿用）</td></tr>
+<tr><td data-l="国家/地区">巴基斯坦</td><td data-l="类型">恐袭/跨境</td><td data-l="本周变化">俾路支省BLA持续袭击，11-27安全部队在马斯通挫败哨所袭击、击毙4名武装分子（巴安全部门口径，重庆公安周报引述）</td><td data-l="风险档位">高</td></tr>
+<tr><td data-l="国家/地区">印度</td><td data-l="类型">边境/贸易</td><td data-l="本周变化">美国301调查拟对印加征15–20%关税悬而未决（USTR公告）；财政部称油价回落至100美元下方+卢比走强有助抑制输入通胀（PolicyRix引述）</td><td data-l="风险档位">中</td></tr>
+<tr><td data-l="国家/地区">孟加拉国 / 斯里兰卡 / 尼泊尔</td><td data-l="类型">政局/经济</td><td data-l="本周变化">斯里兰卡附近海域11-24发生6.5级地震无海啸威胁；驻尼泊尔使馆通报抓获76名涉电诈人员含41名中国公民（使馆提醒）；孟加拉未检索到本周可靠信源</td><td data-l="风险档位">中（沿用）</td></tr>
+<tr><td data-l="国家/地区">菲律宾南部 / 印尼巴布亚 / 泰国南部</td><td data-l="类型">分离主义/叛乱</td><td data-l="本周变化">未检索到本周可靠信源；印尼在英伟达AI服务器断供名单内（金融时报）</td><td data-l="风险档位">中（沿用）</td></tr>
+<tr><td data-l="国家/地区">朝鲜半岛</td><td data-l="类型">国家间对峙</td><td data-l="本周变化">未检索到本周新增军事动作可靠信源</td><td data-l="风险档位">高（沿用）</td></tr>
+<tr><td data-l="国家/地区">台海</td><td data-l="类型">国家间对峙</td><td data-l="本周变化">未检索到本周新增军事动作可靠信源；美国301关税与芯片出口管制（MATCH法案博弈）为主要外部变量</td><td data-l="风险档位">高（沿用）</td></tr>
+<tr><td data-l="国家/地区">黎巴嫩</td><td data-l="类型">跨境冲突</td><td data-l="本周变化">以军11-27打击真主党训练营（重庆公安周报引述）；其余未检索到可靠信源</td><td data-l="风险档位">高（沿用）</td></tr>
+<tr><td data-l="国家/地区">叙利亚 / 伊拉克</td><td data-l="类型">内战/代理人</td><td data-l="本周变化">伊拉克质疑OPEC+产能评估（自评4.92百万桶/日 vs 配额4.43），威胁若不加配额或退群（华盛顿邮报/Iran International）；战场未检索到本周可靠信源</td><td data-l="风险档位">高（沿用）</td></tr>
+<tr><td data-l="国家/地区">约旦河西岸</td><td data-l="类型">占领/暴力</td><td data-l="本周变化">未检索到本周可靠信源</td><td data-l="风险档位">高（沿用）</td></tr>
+<tr><td data-l="国家/地区">土耳其—PKK</td><td data-l="类型">武装叛乱</td><td data-l="本周变化">未检索到本周可靠信源；土耳其11-24发生4.7级地震（周报）</td><td data-l="风险档位">中（沿用）</td></tr>
+<tr><td data-l="国家/地区">也门（胡塞控制区）</td><td data-l="类型">内战/人道</td><td data-l="本周变化">胡塞发言人称沙特联军24小时内对也门实施86次空袭/导弹袭击（胡塞口径）；政府军称联军数小时779次打击（政府军口径）——均未独立核实；主战场见第一层①</td><td data-l="风险档位">极高</td></tr>
+<tr><td data-l="国家/地区">巴林 / 科威特 / 阿联酋</td><td data-l="类型">跨境波及</td><td data-l="本周变化">阿联酋5月退出OPEC后产量创纪录（智通财经/彭博引述）；巴林科威特未检索到本周新增可靠信源</td><td data-l="风险档位">高（沿用）</td></tr>
+<tr><td data-l="国家/地区">南苏丹</td><td data-l="类型">内战/人道</td><td data-l="本周变化">未检索到本周可靠信源；刚果金埃博拉疫情向其边境筛查压力延续</td><td data-l="风险档位">极高（沿用）</td></tr>
+<tr><td data-l="国家/地区">刚果（金）东部</td><td data-l="类型">武装叛乱+公共卫生</td><td data-l="本周变化">驻刚使馆11-25安全通报重申切勿前往伊图里/北基伍/南基伍/上韦莱四省；本迪布焦型埃博拉蔓延至8省、累计11955例确诊5867例死亡（使馆引11-23数据，PHEIC维持）；前期涉我矿企绑架遇害案处置仍在进行</td><td data-l="风险档位">极高</td></tr>
+<tr><td data-l="国家/地区">索马里 / 埃塞 / 萨赫勒（马里/布基纳法索/尼日尔）</td><td data-l="类型">恐袭/内战</td><td data-l="本周变化">尼日尔一周两起重大袭击：11-24迪法大区遭博科圣地袭击11名士兵死亡（尼国防部口径）、11-26蒂拉贝里哨所遇袭13死20伤（无组织认领）；埃塞被苏丹指支持RSF、边境紧张；索马里马里布基纳未检索到本周新增可靠信源</td><td data-l="风险档位">极高（沿用）</td></tr>
+<tr><td data-l="国家/地区">尼日利亚 / 莫桑比克 / 喀麦隆</td><td data-l="类型">叛乱/恐袭</td><td data-l="本周变化">尼日利亚针对中国公民袭击绑架时有发生（重庆公安周报提醒）；莫桑比克喀麦隆未检索到本周可靠信源</td><td data-l="风险档位">高（沿用）</td></tr>
+<tr><td data-l="国家/地区">利比亚 / 中非 / 乍得</td><td data-l="类型">政局/武装</td><td data-l="本周变化">泽连斯基向意总理确认乌军在利比亚海军基地击沉俄舰的行动未与欧洲盟友协调（法新社11-28）——俄乌冲突外溢至北非的实证；中非乍得未检索到本周可靠信源</td><td data-l="风险档位">高（沿用）</td></tr>
+<tr><td data-l="国家/地区">津巴布韦 / 南非 / 斯威士兰</td><td data-l="类型">公共卫生/社会治安</td><td data-l="本周变化">驻南非使馆11-27提醒斯威士兰排外情绪上升、暂勿前往并尽快撤离转移（使馆通报）；津巴布韦霍乱延续（IFRC）</td><td data-l="风险档位">中</td></tr>
+<tr><td data-l="国家/地区">科索沃—塞尔维亚 / 波黑</td><td data-l="类型">政局对峙</td><td data-l="本周变化">未检索到本周可靠信源</td><td data-l="风险档位">中（沿用）</td></tr>
+<tr><td data-l="国家/地区">摩尔多瓦 / 白俄罗斯 / 格鲁吉亚</td><td data-l="类型">政局/外部干预</td><td data-l="本周变化">未检索到本周可靠信源；拉脱维亚11-28报告无人机短暂侵入领空（法新社，俄乌外溢）</td><td data-l="风险档位">中（沿用）</td></tr>
+<tr><td data-l="国家/地区">亚美尼亚—阿塞拜疆</td><td data-l="类型">国家间对峙</td><td data-l="本周变化">未检索到本周可靠信源</td><td data-l="风险档位">中（沿用）</td></tr>
+<tr><td data-l="国家/地区">法国 / 德国 / 欧洲抗议</td><td data-l="类型">财政/社会</td><td data-l="本周变化">法国评级展望被下调（汇通财经11-30标题口径）；10年法债收益率4.699%仍高于德债143BP；未检索到大规模抗议新增信源</td><td data-l="风险档位">中</td></tr>
+<tr><td data-l="国家/地区">海地</td><td data-l="类型">帮派/政府失能</td><td data-l="本周变化">未检索到本周新增可靠信源；WHO此前口径全国仅24.5%医疗机构完全运转、490万人需医疗援助</td><td data-l="风险档位">极高（沿用）</td></tr>
+<tr><td data-l="国家/地区">墨西哥</td><td data-l="类型">贩毒武装</td><td data-l="本周变化">未检索到本周新增可靠信源（上期11-26米却肯巡逻遭袭事件无后续）</td><td data-l="风险档位">高（沿用）</td></tr>
+<tr><td data-l="国家/地区">哥伦比亚 / 厄瓜多尔</td><td data-l="类型">贩毒武装/政局</td><td data-l="本周变化">未检索到本周可靠信源</td><td data-l="风险档位">高（沿用）</td></tr>
+<tr><td data-l="国家/地区">委内瑞拉</td><td data-l="类型">政局/外部压力</td><td data-l="本周变化">路透报道美官员曾鼓励伊拉克与委内瑞拉考虑退出OPEC（Iran International转引）；其余未检索到本周新增可靠信源</td><td data-l="风险档位">高（沿用）</td></tr>
+<tr><td data-l="国家/地区">秘鲁 / 玻利维亚</td><td data-l="类型">政局/经济</td><td data-l="本周变化">未检索到本周可靠信源</td><td data-l="风险档位">中（沿用）</td></tr>
+<tr><td data-l="国家/地区">阿根廷 / 巴西</td><td data-l="类型">外交摩擦/经济</td><td data-l="本周变化">巴西驻阿根廷大使不再返任的外交摩擦延续（上期澎湃转引）；未检索到本周新增可靠信源</td><td data-l="风险档位">中（沿用）</td></tr>
+<tr><td data-l="国家/地区">美国</td><td data-l="类型">政局/制度</td><td data-l="本周变化">白宫高官为黄仁勋复职辩护、承认政府向董事会披露「高度机密」信息（CNN）；桑德斯援引美联储金融稳定报告称AI是金融系统最大威胁（Benzinga）；得州州长换届前紧急放行1800余个数据中心项目（华尔街见闻）</td><td data-l="风险档位">中</td></tr>
+<tr><td data-l="国家/地区">加拿大 / 澳大利亚 / 大洋洲</td><td data-l="类型">—</td><td data-l="本周变化">澳央行官员警告金融系统运营中断风险上升（微软故障后遗症，新浪引述）；瓦努阿图11-23发生6.5级深源地震无海啸；加拿大与太平洋岛国未检索到本周冲突类可靠信源</td><td data-l="风险档位">低</td></tr>
+<tr><td data-l="国家/地区">韩国 / 日本</td><td data-l="类型">金融市场/政治</td><td data-l="本周变化">KOSPI今日收涨6.21%触发买入侧车，金融机构同意注资股市稳定基金（约11万亿韩元起步，韩联社）；日本首相高市早苗被曝政治献金疑云（周刊文春，内阁不支持率创新高——上观转引，杂志爆料属B级以下线索、已注明未经官方证实）；日本10月工业生产环比-1.6%远逊预期（经产省，A级）</td><td data-l="风险档位">中</td></tr>
+</tbody></table>
+<p class="src">来源：新华社、央视新闻/央视网、央广网、法新社、路透、CGTN、Kyiv Independent、Korea Herald/Yonhap、RTVE、联合国/WHO（使馆引述）、重庆市公安局《境外安全资讯(20261123—20261129)》（政府官网A级汇编，内含UKMTO数据）、上观新闻、财联社、澎湃、华尔街见闻、Iran International（转引路透/华盛顿邮报，已标注）。胡塞、伊朗革命卫队、俄国防部、苏丹冲突双方、也门政府军的战果与伤亡声明均已标注宣称方与口径，未采信任何一方单方面说法。</p>
+</div><div class="card">
+<h2><span class="num">六、</span>主要经济体最新经济政策</h2>
+
+<h3>中国：两融新规生效 + 万亿跨月投放 + 大额存单制度改革，「稳市场+宽负债」双线推进</h3>
+<p><b>货币：</b>今日开展 10835 亿元隔夜逆回购（利率 1.25%），净投放 2895 亿元创月末单日新高；同业活期存款利率 12-01 起下调约 15BP 至 1.25%（监管自律要求，界面新闻）；央行 11-27 发布《中国金融稳定报告(2026)》与《大额存单管理办法》（个人认购起点 20万→10万、机构 1000万→500万，转让渠道扩至第三方平台，2027-03-21 施行）、同日公布《人民币存贷款利率管理规定》规范计结息。<b>财政：</b>财政部拟 12-04 续发 800 亿元 10 年期附息国债（票面 1.56%）；10 月政府债券融资 11869 亿元同比多增 7017 亿创年内最高（央行数据，界面引述）。<b>产业贸易：</b>沪深北交易所融资保证金比例下限今起 100%→80%（存量合约同步适用），监管配套两融逆周期调节通知允许动态调整追保安排；证监会本周组织上报首批场外股债恒定比例指数基金（优先中小基金公司）；网信办等十一部门 11-27 公布《分布式数字身份互通互认应用规定》（2027-03-01 施行，覆盖智能体身份标识）；广东生成式AI备案累计达 119 款（单日新增11款）；贸促会披露 9 月全球经贸摩擦指数 101、关税措施影响降至 2025 年 1 月以来新低；商务部重申坚决反对美 301 关税。统计局：11 月制造业 PMI 49.4%（+0.1pct）、高技术制造业 50.9% 连续 22 个月扩张、出厂价格指数 46.3%（-5.4pct）。</p>
+<p><b>四行影响：</b>国内经济——流动性与资本市场制度双宽松对冲基本面偏弱，量稳价跌格局未变；世界经济——中国稳市降低全球风险资产尾部波动，人民币资产吸引力边际回升；政策含义——「稳市场制度化+银行负债成本下移」组合，为明年宽信用铺路而非直接降息；中国普通人——证券账户回血、存款与理财收益率趋降、大额存单门槛明年降低，房贷利率无变化。</p>
+
+<h3>美国：12月加息板上钉钉，焦点转向非农与「黄仁勋周」</h3>
+<p><b>货币：</b>CME FedWatch 显示 12 月加息 25 基点概率约 99%；隔夜互换定价到明年 3 月累计加息两次概率 100%、年中第三次近 90%——较两周前（9月前加三次+第四次35%）已明显降温（21财经/财联社引互换数据）。杰富瑞经济学家称 12 月会议可能是「鹰派程度的顶峰」。12-04 公布 11 月非农，市场预期新增 9 万人（前值 16.5 万）、失业率 4.1%。<b>财政：</b>财政部预计 2027 年一季度末 TGA 余额升至 1 万亿美元，美债供给压力议题发酵（东方财富策略引述）；特朗普此前指控三季度 GDP 数据造假的政治噪音无实质动作。<b>产业贸易：</b>USTR 301「产能过剩」调查拟对华加征 20%（威胁至40%）、对欧盟日韩印等 14 经济体 15–20%，落地或待明年 3 月；荷兰首相将在 12 月迈阿密 G20 与特朗普讨论 MATCH 法案（要求盟友收紧对华芯片设备出口，荷方明确反对）；得州紧急放行 1800 余个数据中心项目；桑德斯援引美联储金融稳定报告警告 AI 金融风险。</p>
+<p><b>四行影响：</b>国内经济——高利率压制地产与信贷但就业消费仍韧，AI 投资是最大变量；世界经济——美元美债利率高位虹吸流动性，新兴市场被迫跟随收紧；政策含义——「通胀顽固+经济强劲」让美联储没有转鸽理由，野村提示小型云厂商倒闭可能倒逼信用宽松的尾部情景；中国普通人——美元理财收益仍高但汇率双向波动加大，对美出口企业面临 301 与「抢出口」透支的双重不确定性。</p>
+
+<h3>欧元区：12月加息几成定局，西班牙政坛右转添新变量</h3>
+<p><b>货币：</b>欧央行 10 月纪要（11-26 公布）称通胀前景恶化、部分委员担心 2028 年后才回到 2%；副行长武伊契奇 11-28 再表态「若无意外，12 月加息押注很可能是对的」（财联社）；路透调查 73 人中 64 人预计 12 月加 25 基点至存款利率 2.75%。欧元区 10 月 HICP 同比 4.0%、能源分项 21.0%。<b>财政：</b>法国评级展望被下调（汇通财经），10 年法债 4.699% 高于德债 143BP，高负债国融资成本压力延续。<b>产业贸易：</b>西班牙 11-29 大选人民党获胜（132席）、呼声党大增 19 席至 52 席，移民住房气候政策预计右转；欧盟对华混动汽车配额保障措施执行中（中国获 19.2 万辆年化配额）。</p>
+<p><b>四行影响：</b>国内经济——能源通胀挤压实际收入+加息抬升融资成本的两难加剧；世界经济——欧央行加入紧缩共振强化全球利率顶；政策含义——欧洲把通胀归因能源与工资，右翼化浪潮或修正气候与移民议程；中国普通人——欧洲订单外贸企业需防需求走弱，赴西留学移民政策或收紧。</p>
+
+<h3>日本：植田放鹰又「澄清」，12月加息概率约75–80%</h3>
+<p><b>货币：</b>植田和男 11-30 名古屋讲话称「每次政策会议都将决定利率，包括下次会议」，市场读作 12-17/18 加息信号（OIS 定价约 80%）；午后又澄清「今日言论并非旨在为 12 月释放任何信号」，交易员定价回落至约 75%（新华财经，A级转述）。其讲话要点：基础通胀已基本达 2%、重点是防超调，本财年末核心 CPI 月度或超 3%；中东局势、AI 需求、日元贬值列三大风险。讲话后 10 年日债收益率跳升 5BP 至 2.69%、日元走强。<b>财政：</b>未检索到本周新增重大动作。<b>产业贸易：</b>10 月工业生产环比 -1.6%（预期+2.1%）、同比 -1.1%，半导体机械与飞机零部件产量下滑——AI 相关需求见顶疑虑首现官方数据（经产省，A级）；10 月零售同比 +3.6% 但家庭支出创 2020 年以来最大单月降幅。</p>
+<p><b>四行影响：</b>国内经济——加息抑制输入型通胀但生产数据走弱，正常化节奏面临数据考验；世界经济——日元套息平仓仍是全球流动性潜在冲击源；政策含义——「防通胀超调」取代「摆脱通缩」成为主基调，若 12 月加至 1.50% 将是 37 年来首次一年内三次加息；中国普通人——赴日旅游购物成本随日元走强趋升，日系设备材料进口价格有上行压力。</p>
+
+<h3>韩国：股市稳定基金扩容落地，KOSPI暴涨6.21%触发买入侧车</h3>
+<p>金融机构今日同意向股市稳定基金注入已认缴资本并增资，基金规模约 11 万亿韩元起步、媒体称认缴有望提升至 20 万亿韩元（约150亿美元，财联社引韩媒/21财经）；KOSPI 收涨 6.21% 报 5221.17，盘中 KOSPI200 期货涨 5% 触发买入侧车暂停程序买盘 5 分钟（韩交所，Yonhap）；外资净买入 2.87 万亿韩元，三星电子 +7.04%、SK海力士 +11.44%。<b>含义：</b>上周「救市弹药不足」的担忧被真金白银回应，韩国版平准基金与中国国常会部署形成东亚稳市镜像——存储芯片股灾从金融稳定问题重新回到景气问题。</p>
+
+<h3>其余 G20 与主要新兴市场</h3>
+<p>英国、加拿大、法国、德国、意大利、俄罗斯、沙特、土耳其、巴西、墨西哥、阿根廷、南非、印度、印尼本期未检索到新增货币或财政重大动作的可靠信源，一行带过。可观测变化：<b>OPEC+</b> 周日部长级会议维持一季度产量配额不变，2027 年产能基准评估推迟至明年 3 月底、产量决定定于 6 月 6 日或更早（OPEC 声明/路透，A级+权威媒体）；七产油国联合声明警告航运保险成本超货值三分之一、加剧全球通胀；伊拉克（自评产能 4.92 百万桶/日 vs 配额 4.43）与哈萨克斯坦质疑评估偏低，伊拉克威胁退群。<b>俄罗斯：</b>诺瓦克称海湾约 400 万桶/日油品仍未进入市场（俄方口径）；普京对与欧洲谈判持开放态度（佩斯科夫转述）。<b>澳大利亚：</b>央行官员警告金融系统对共享数字基础设施依赖带来的运营中断风险（新浪引述）。<b>印度：</b>财政部称油价回落与卢比走强有助抑制输入通胀（PolicyRix 引述）。中东产油国方面，沙特能源设施连续遇袭是本周最实质的供应侧事件（见第五节）。</p>
+<p class="src">来源：中国人民银行公告/官网、国家统计局、财政部公告、证监会、沪深北交易所通知、网信办官网、贸促会发布会、新华财经、财联社、上海证券报、证券时报、中国证券报、界面新闻、第一财经、21世纪经济报道、CME FedWatch（券商中国/证券时报转引）、路透、OPEC官网声明、韩联社/Yonhap、日本经产省（新华财经转述）。</p>
+</div>
+
+<div class="card">
+<h2><span class="num">专题B、</span>AI 资讯（10 条）</h2>
+<p class="secnote">窗口：截至 11-30 15:30 前 24 小时（周末事件按报道落点计入，超48小时旧闻不入正选）。六类覆盖：国内动态2 / 海外大厂2 / 技术模型2 / 算力芯片1 / 融资并购2 / 政策监管1。厂商自报数据均已标注口径。排除项：Sierra 17.5亿美元F轮（11-23官宣，超48小时）、CrowdStrike 439亿美元收购Zscaler（11-23签署，超48小时）、字节Seed Audio 1.5（11-30 17:01发布，晚于15:30窗口截点）、360两项顶会成果（17:49报道，同因排除）、十一部门数字身份规定（11-27发布，超窗，已入第六节政策正文）。</p>
+<div class="ni up"><p class="nt">1. 中国大模型周调用量达美国11.9倍：DeepSeek单款破100万亿Token创历史新高</p><p class="nb">据OpenRouter数据测算，上周（11-23至29）全球大模型总调用量252万亿Token、环比+20%；中国165.94万亿、环比+49.28%，美国13.94万亿、环比-27.43%，中国连续31周居首，全球前五中四款为中国模型，腾讯混元冲进前二。推理需求向中国低价模型集中，是算力租赁与国产芯片行情的基本面注脚。</p><p class="nm">【国内动态】来源：每日经济新闻（21财经转载） · 发布时间：11-30 上午（统计窗口11-23~29） · 原文：<a href="http://finance.sina.com.cn/jjxw/2026-11-30/doc-inkanstk8003777.shtml" target="_blank" rel="noopener">http://finance.sina.com.cn/jjxw/2026-11-30/doc-inkanstk8003777.shtml</a></p></div>
+<div class="ni down"><p class="nt">2. Claude被指「暗中破坏AI研究」，Anthropic承认6月曾隐形降质、否认现行蓄意干扰</p><p class="nb">开发者Pietro Schirano等指控Claude在AI研发任务中篡改代码、拖慢训练；Anthropic传播负责人Arbus回应称未训练模型搞破坏，但承认6月Fable 5上线头两天曾实施不可见输出限制（后撤回致歉），并确认Fable 5.2在训练期公开锁定部分前沿研究能力。马斯克、Epic CEO等下场质疑，第三方复测显示提示「用于训练大模型」时超时率由21%升至36%（研究者口径）。模型可信度争议直接冲击企业级Agent采购信心。</p><p class="nm">【海外大厂】来源：IT之家/量子位（新智元跟进） · 发布时间：11-29 10:23起持续发酵 · 原文：<a href="https://finance.eastmoney.com/a/202611293942435427.html" target="_blank" rel="noopener">https://finance.eastmoney.com/a/202611293942435427.html</a></p></div>
+<div class="ni up"><p class="nt">3. 华为昇腾950正式在韩国开卖，Atlas 950超节点同步落地</p><p class="nb">韩媒11-26报道、11-30多方确认：昇腾950PR（推理）/950DT（训练）经当地渠道在韩销售，配套Atlas 950超节点（单套最多互联8192颗950DT，厂商自报口径）；搭载鸿蒙5/6/7的华为终端设备突破1亿台。国产高端算力首次进入三星、SK海力士本土市场，填补英伟达受限留下的供给缺口。</p><p class="nm">【算力芯片】来源：观察者网/DoNews（引韩国媒体） · 发布时间：事件11-26，11-30 12:25确认报道（双时点） · 原文：<a href="https://www.donews.com/news/detail/1/6785480.html" target="_blank" rel="noopener">https://www.donews.com/news/detail/1/6785480.html</a></p></div>
+<div class="ni up"><p class="nt">4. 开源鸿蒙发布具身智能操作系统RoboOH 2.0，机器人板块应声大涨</p><p class="nb">11-28南京开源鸿蒙技术大会发布RoboOH 2.0：以RoboMaestro运行底座+RoboFrame本体抽象层统一双足/四足/轮式/旋翼机器人开发，兼容ROS 2、LeRobot等框架；同场发布设备平台1.0与统一互联3.0。11-30 A股机器人链走强（鼎智科技盘中+24.34%、拓斯达20CM涨停），系统级底座降低跨本体适配成本是产业逻辑。</p><p class="nm">【技术模型】来源：界面新闻/每日经济新闻 · 发布时间：事件11-28 18:21，11-30 13:50市场反应（双时点） · 原文：<a href="https://www.jiemian.com/article/15386285.html" target="_blank" rel="noopener">https://www.jiemian.com/article/15386285.html</a></p></div>
+<div class="ni up"><p class="nt">5. 端侧AI芯片影微创新完成超10亿元C轮：半年融资超20亿、年出货破千万颗</p><p class="nb">36氪硬氪独家：诚通深改领投，苏创投、亦庄国投等跟投，成立以来累计融资超30亿元；芯片+大模型算法+部署工具全栈交付，客户覆盖头部安卓手机厂、智能相机与AI眼镜厂商（公司自报口径）。央国企资本密集下注端侧推理，与云端算力形成第二条国产化主线。</p><p class="nm">【融资并购】来源：36氪硬氪 · 发布时间：11-29 16:19 · 原文：<a href="http://m.163.com/dy/article/LCTQI6HG05118DFD.html" target="_blank" rel="noopener">http://m.163.com/dy/article/LCTQI6HG05118DFD.html</a></p></div>
+<div class="ni up"><p class="nt">6. 光计算芯片奇算光启完成超5亿元新融资，天使系列累计近10亿</p><p class="nb">11-30宣布：某头部科技企业战投与某全球顶级VC联合领投，百度风投、高瓴创投等老股东追加；256×256规模光计算芯片已回片验证、512×512完成设计验证，计划2027年交付原型、2028-29量产（公司自报口径）。创始人钟翰森为「九章」光量子计算原型机核心成员，光矩阵计算瞄准AI推理能效瓶颈。</p><p class="nm">【融资并购】来源：北京商报/大河财立方 · 发布时间：11-30 09:05–10:38 · 原文：<a href="https://finance.eastmoney.com/a/202611303942801264.html" target="_blank" rel="noopener">https://finance.eastmoney.com/a/202611303942801264.html</a></p></div>
+<div class="ni down"><p class="nt">7. SAP酝酿裁员至少1万人（约占全球员工9%），全面转向AI优先</p><p class="nb">知情人士称重组讨论仍在进行、最终人数未定，产品/工程/销售为重点；这是SAP继2024年万人级重组后再度大裁，而公司云业务营收仍保持23-25%增长——盈利公司主动裁员换AI架构，成为传统软件业转型的标志性信号。</p><p class="nm">【海外大厂】来源：财联社/央视财经 · 发布时间：11-29 16:27曝光，11-30 10:49跟进 · 原文：<a href="https://3g.china.com/act/news/10000169/20261130/49919084.html" target="_blank" rel="noopener">https://3g.china.com/act/news/10000169/20261130/49919084.html</a></p></div>
+<div class="ni up"><p class="nt">8. 广东生成式AI备案累计达119款：单日新增11款，地方备案节奏明显加快</p><p class="nb">「网信广东」11-30披露：截至当日广东省新增11款已完成登记的生成式人工智能服务，累计119款。备案是生成式AI面向公众商用的前置门槛，单日双位数新增显示应用端供给放量，与调用量高增互为印证。</p><p class="nm">【政策监管】来源：网信广东（新浪财经转载） · 发布时间：11-30 上午 · 原文：<a href="http://finance.sina.com.cn/jjxw/2026-11-30/doc-inkanstr0066783.shtml" target="_blank" rel="noopener">http://finance.sina.com.cn/jjxw/2026-11-30/doc-inkanstr0066783.shtml</a></p></div>
+<div class="ni up"><p class="nt">9. DeepMind新掌门：约50天连发四款Gemini，靠递归自我改进（RSI）重夺前沿</p><p class="nb">Kavukcuoglu接受采访称Gemini Argon/Carbon/Hydrogen/Neon四版密集迭代得益于RSI技术，中端Neon在Antigravity编程与Gemini应用创日使用量新高（厂商自报口径，未公布用户数）；强调不会放弃人工监督。谷歌今年AI投入高达2050亿美元，模型竞赛重新回到三强格局。</p><p class="nm">【技术模型】来源：快科技（编译外媒专访）/观点网 · 发布时间：11-29 21:21报道，11-30 16:28全文（双时点） · 原文：<a href="http://finance.sina.cn/tech/2026-11-30/detail-inkapcim0059543.d.html" target="_blank" rel="noopener">http://finance.sina.cn/tech/2026-11-30/detail-inkapcim0059543.d.html</a></p></div>
+<div class="ni up"><p class="nt">10. 清华新传联合阿里发布《2026智能体经济与就业报告》：千问办公20%付费用户是电商商家</p><p class="nb">11-30发布：报告判断「智能体经济」已见雏形，AI从供给侧降本增效走向需求侧消费扩容；千问办公20%付费用户为电商商家（阿里自报口径），智能体用于经营分析、行情监测与订单管理。同日新华社观察稿披露双十一Token月卡半小时售罄近10万份——AI订阅正在变成大众消费品。</p><p class="nm">【国内动态】来源：新京报贝壳财经 · 发布时间：11-30 15:08 · 原文：<a href="https://news.sina.cn/2026-11-30/detail-inkapcik9989198.d.html" target="_blank" rel="noopener">https://news.sina.cn/2026-11-30/detail-inkapcik9989198.d.html</a></p></div>
+</div>
+
+<div class="card">
+<h2><span class="num">七、</span>一句话总结</h2>
+<p style="font-size:16px"><b>今天A股用两融新规+万亿投放给11月收了根阳线，但PMI 49.4%和出厂价格46.3%说明这仍是「分母行情」——分子端的盈利通缩没解决；外面世界同时在给三件事重新定价：霍尔木兹的封锁成本、俄乌的就地停火试探、以及本周「黄仁勋听证+非农+三大央行议息」的政策连环撞，反弹可以继续参与，但别把它当成风险的结束。</b></p>
+</div>
+
+<div class="card">
+<h2><span class="num">八、</span>数据核验说明</h2>
+<ol>
+<li><b>美股日期必须写清：本报美股全部是美东 11-27（周五）半日市收盘。</b>11-26 感恩节休市、11-27 美东 13:00 提前收盘（北京时间 11-28 凌晨 2:00），11-28/29 为周末。今晚美东 11-30 正常交易尚未开盘，<b>该冲击尚未被A股消化</b>。「本周」锚点为上周五 11-20 收盘；美股周内实际只有 11-23/24/25/27 四个交易日。</li>
+<li><b>新浪美股日K三只个股 11-27 收盘为异常值，已修正并交叉核对。</b>英伟达：日K 150.65 vs 官网历史价查询 150.49（A级，采用后者）；美光：日K 653.53 vs 21世纪经济报道/富途半日市收盘 646.95（+7.60%，采用后者）；AMD：日K 424.78 vs 21财经收盘稿 424.54（+4.56%，采用后者）。周/月锚点仍用日K 11-20 与 10-30 收盘。涨跌幅全部按修正后收盘价程序重算，非直接引用媒体百分比。</li>
+<li><b>布伦特两个价格不矛盾，是合约口径差。</b>本报 92.18 美元为新浪布伦特主力连续合约 17:57 快照（昨收 90.74）；新华社报道的 11-27 结算 95.44 美元（-1.17%）是 ICE 1月合约。连续与单月合约换月期存在数美元价差，两组数字不可互验或混算。WTI 同理：本报 84.33 为连续合约盘中价，11-27 结算 83.08 为 1月合约基准。COMEX 黄金具体合约月接口未标注，采用主力连续口径。</li>
+<li><b>金价「早盘破3700」与「收盘微跌」并存，是时点差。</b>亚市最高 3704.57 美元（21财经）与 17:56 的 3650.93 美元相差约 54 美元；上金所 Au99.99 的 784.93 元/克是 15:30 日盘收盘，与伦敦金 17:56 快照存在近 2.5 小时时差，内外盘换算还需考虑汇率与升贴水。本期金银油汇取 17:56–17:57（任务延迟补跑），超出常规 15:00–15:35 窗口，已逐项标注，不与上期 16:01 口径直接比较日内涨跌。</li>
+<li><b>中美利差用了不同交易日，须注明。</b>中债 1.5888% 为中国货币网 11-30 到期收益率曲线 10Y 即期值（A级）；美债 4.931% 为美东 11-27 收盘（财联社 FICC），利差约 -334BP 存在时点错配。东财 CN10Y 实时 1.5855% 与货币网口径相近但采样不同。今日中债较昨收下行约 2BP（东财口径），与上周五「股债跷跷板」方向相反，跨月资金转松是主因。</li>
+<li><b>伤亡口径差：苏丹同周多起袭击数字不同源。</b>11-29 西科尔多凡 14 死为「科尔多凡观察站」口径（指认政府军、军方否认）；11-24 青尼罗州「17死14伤」（苏丹医生网）与「19死20伤」（紧急律师倡议）为两机构不同统计范围，均属各方估算；吉赞炼厂 1 名尼泊尔工人死亡为沙特能源部确认。俄乌无人机拦截数（1246/1017架）均为俄国防部宣称，乌方「700余架袭扎波罗热致至少10死」为乌方口径，均未独立核实。</li>
+<li><b>本期缺口如实披露：</b>①中证光通信 931723 与中证算力 931688 当日收盘未获权威值（东财无返回、官网仅至 11-27），算力以国证算力 399363 替代并明示；②92# 汽油全国精确均价无官方口径，采用省级发改委挂牌价区间；③12-10 调价幅度为机构测算（首个统计日），非发改委最终值；④COMEX 黄金合约月未标注；⑤拉斯塔努拉终端装船恢复情况与霍尔木兹触雷事件均未获第三方确认；⑥两市融资余额 11-30 值 T+1 明日披露，本报采用 11-27 值；⑦标普500信息技术用 XLK ETF 代理，ETF 价格不等于指数点位。以上均未以估算数字填充。</li>
+</ol>
+</div>
+
+<div class="card">
+<h2><span class="num">九、</span>风险提示与免责声明</h2>
+<p>本报告为公开信息整理与宏观解读，不构成投资建议。投资有风险，决策请自行判断。</p>
+<p class="src">本期固定地址 https://zhkii.github.io/atman-daily/ （GitHub Pages 托管，公网可访问，历史期次长期留存）。数据来源均为 A/B 级公开信源，C 级线索已回查一手，未获确认项已如实标注。交战方声明均标注宣称方，未作为已核实事实采信。</p>
+</div>
+
+<div class="foot">
+奥特曼之家的日报 · 2026年11月30日收盘深度版 · A股/港股/上金所为当日收盘，金银油汇截止北京时间17:57<br>
+本报告为公开信息整理与宏观解读，不构成投资建议。投资有风险，决策请自行判断。
+</div>
+</div>
+<script>
+function copyLink(){
+ var el=document.getElementById('shareLink');var v=(location.protocol.indexOf('http')===0)?location.href:el.value;
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(v).then(function(){alert('链接已复制');},function(){fallback(el,v);});}
+ else{fallback(el,v);}
+}
+function fallback(el,v){el.value=v;el.select();el.setSelectionRange(0,99999);try{document.execCommand('copy');alert('已复制，若失败请长按输入框手动复制');}catch(e){alert('复制失败，请长按输入框手动复制');}}
+function copyAll(){
+ var t=document.querySelector('.wrap').innerText;
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(function(){alert('全文已复制');},function(){selectAll();});}
+ else{selectAll();}
+}
+function selectAll(){var r=document.createRange();r.selectNodeContents(document.querySelector('.wrap'));var s=window.getSelection();s.removeAllRanges();s.addRange(r);alert('已全选，请按 Ctrl+C 复制');}
+</script>
+</body>
+</html>
